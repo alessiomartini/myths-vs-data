@@ -12,7 +12,7 @@
 - [x] Seconda tornata: 10 affermazioni (15 totali)
 - [x] Terza tornata: 15 affermazioni (30 totali), 7 sinistra/critico, 7 destra/mercato, 1 popolare
 - [ ] Leggere le 15 nuove schede prima del merge (Alessio)
-- [ ] Totale ancora sbilanciato (15 destra/mercato, 11 sinistra/critico, 4 popolare): alla prossima tornata più tesi di sinistra o popolari
+- [ ] Totale ancora sbilanciato (15 destra/mercato, 11 sinistra/critico, 4 popolare): alla prossima tornata più tesi di sinistra o popolari, e anche tesi di destra/mercato che reggono (nella terza tornata nessuna va oltre «in parte», mentre due di sinistra risultano vere o quasi)
 - [ ] Aggiungere a `proprieta-furto` i fatti empirici sottostanti (unica normativa senza)
 - [ ] Per ogni affermazione normativa: elenco dei fatti empirici sottostanti
 - [ ] Aggiungere un dato primario (grafico proprio) dove OWID non basta (SPIVA, TIC, WID)
@@ -30,7 +30,7 @@
 - **Grafici**: iframe del grapher di Our World in Data (CC-BY) quando c'è; consenso degli esperti dai sondaggi Clark Center; dati primari (SPIVA, US Treasury TIC, WID).
 - **Dump AI scartati come fonti**: i file in `sources/raw-ai-dumps/` hanno citazioni senza URL e alcune "realtà" di parte; usati solo come lista di affermazioni.
 - **Widget Feedback**: copia identica di `site-notes/widget/notes-widget.js` (non modificarla qui).
-- Fonti della terza tornata lette come abstract o comunicato: NBER, AEA ed econpapers, ILO (comunicato, non il rapporto), Trinity 1998 (tramite Pfau 2015). Lette per intero o quasi: Marie e Pinotti (copia su archive.org), Haberl, Young (copia su un sito di Berkeley).
+- Fonti della terza tornata lette come abstract o comunicato: NBER, AEA ed econpapers, Anarkulova (Cambridge), Vogel e Hickel (LSE), ILO (comunicato, non il rapporto), Trinity 1998 (tramite Pfau 2015). Testo completo aperto, letti solo i passaggi citati: Marie e Pinotti (copia su archive.org), Haberl, Young (copia su un sito di Berkeley).
 - Limite: SPIVA e CBO bloccano il fetch automatico (403); per SPIVA le cifre precise non sono state ricontrollate sul PDF, quindi la scheda cita solo la conclusione qualitativa.
 
 ## Log
