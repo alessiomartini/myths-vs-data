@@ -4,11 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Miti e dati</title>
-<link rel="stylesheet" href="css/style.css?v=1">
+<script src="js/theme.js?v=1" data-site="myths-vs-data"></script>
+<link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 <header>
   <h1>Miti e dati</h1>
+  <button type="button" class="theme-btn" data-theme-toggle aria-label="Tema chiaro o scuro" title="Tema chiaro o scuro">◐</button>
   <p>Affermazioni popolari da entrambi i lati del dibattito, confrontate con le evidenze e i dati.</p>
   <div class="filters">
     <label>Tema <select id="f-topic"></select></label>
@@ -19,6 +21,6 @@
 <main id="list" aria-live="polite"></main>
 <footer><p>Evidenza: <b>consenso</b> (meta-analisi o consenso degli esperti), <b>misto</b>, <b>debole</b>, <b>nessun dato</b>, <b>non empirico</b>. Le affermazioni normative non hanno un verdetto: sono questioni di valori.</p></footer>
 <script src="js/app.js?v=2"></script>
-<script src="js/notes-widget.js?v=4" data-site="myths-vs-data"></script>
+<script src="js/notes-widget.js?v=7" data-site="myths-vs-data"></script>
 </body>
 </html>
