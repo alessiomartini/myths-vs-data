@@ -478,5 +478,136 @@
       }
     ],
     "chart": ""
+  },
+  {
+    "id": "salari-produttivita",
+    "claim": "I salari non crescono più insieme alla produttività",
+    "sides": [
+      "sinistra",
+      "critico del mercato"
+    ],
+    "topic": "Lavoro",
+    "type": "empirico",
+    "verdict": "In gran parte vero che si è aperto un divario; non che il legame fra produttività e salari sia rotto.",
+    "evidence": "misto",
+    "summary": "Schwellnus, Kappeler e Pionnier (OCSE 2017) trovano che nei vent'anni precedenti, nella maggior parte dei paesi OCSE, la produttività del lavoro è cresciuta più della retribuzione reale mediana, cioè di quella del lavoratore tipico. Pesano due cose: la quota del lavoro nel reddito è scesa in circa due terzi dei paesi considerati, e il salario mediano è rimasto indietro rispetto alla media, soprattutto per la forte crescita dei salari molto alti. Per gli USA Stansbury e Summers (NBER 2017) confermano che dal 1973 la retribuzione mediana si è staccata dalla produttività, ma trovano anche che il legame resta: nel 1973-2016 un punto di crescita in più della produttività si associa a 0,7-1 punti in più di crescita della retribuzione mediana e media. Secondo loro altri fattori hanno frenato i salari mentre la produttività li spingeva. Le cause sono discusse, e il quadro cambia da paese a paese.",
+    "sources": [
+      {
+        "title": "Schwellnus, Kappeler, Pionnier (2017), Decoupling of wages from productivity: Macro-level facts, OECD Economics Department WP 1373",
+        "url": "https://econpapers.repec.org/paper/oececoaaa/1373-en.htm"
+      },
+      {
+        "title": "Stansbury e Summers (2017), Productivity and Pay: Is the link broken?, NBER Working Paper 24165",
+        "url": "https://www.nber.org/papers/w24165"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "fabbriche-paesi-poveri",
+    "claim": "Le fabbriche nei paesi poveri peggiorano la vita di chi ci lavora",
+    "sides": [
+      "sinistra",
+      "critico del mercato"
+    ],
+    "topic": "Globalizzazione",
+    "type": "empirico",
+    "verdict": "Dipende: ci sono danni documentati e benefici documentati, a seconda del paese, del lavoro e delle alternative.",
+    "evidence": "misto",
+    "summary": "Blattman e Dercon (NBER 2016) hanno assegnato a sorte, fra i candidati di cinque aziende industriali in Etiopia, un'offerta di lavoro in fabbrica: in un anno i redditi cambiano poco, molti lasciano presto il posto perché lo trovano sgradevole e rischioso, e i problemi di salute seri aumentano di un punto percentuale per ogni mese di lavoro industriale. In Bangladesh, invece, Heath e Mobarak (Journal of Development Economics 2015) trovano che le ragazze che vivono vicino alle fabbriche di abbigliamento rimandano matrimonio e figli, studiano di più quando sono piccole e lavorano di più fuori casa da più grandi. In Indonesia le campagne contro gli sweatshop degli anni Novanta hanno alzato molto i salari reali nelle imprese prese di mira, senza effetti significativi sull'occupazione ma con meno investimenti, meno profitti e più chiusure fra gli impianti piccoli (Harrison e Scorse, American Economic Review 2010). Sono tre contesti diversi: nessuno dei tre studi basta a generalizzare.",
+    "sources": [
+      {
+        "title": "Blattman e Dercon (2016), Occupational Choice in Early Industrializing Societies, NBER Working Paper 22683",
+        "url": "https://www.nber.org/papers/w22683"
+      },
+      {
+        "title": "Heath e Mobarak (2015), Manufacturing growth and the lives of Bangladeshi women, Journal of Development Economics 115",
+        "url": "https://econpapers.repec.org/article/eeedeveco/v_3a115_3ay_3a2015_3ai_3ac_3ap_3a1-15.htm"
+      },
+      {
+        "title": "Harrison e Scorse (2010), Multinationals and Anti-sweatshop Activism, American Economic Review 100(1)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.100.1.247"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "crescita-emissioni",
+    "claim": "Non si può far crescere l'economia e insieme ridurre le emissioni",
+    "sides": [
+      "sinistra",
+      "critico del mercato"
+    ],
+    "topic": "Clima",
+    "type": "empirico",
+    "verdict": "Falso come impossibilità: diversi paesi ricchi lo fanno. Ma finora troppo lentamente per gli obiettivi di Parigi.",
+    "evidence": "misto",
+    "summary": "Le emissioni di CO2 di vari paesi (per esempio Regno Unito, Francia, Germania, Svezia e Italia) sono scese mentre il PIL cresceva, anche contando quelle incorporate nelle importazioni (Our World in Data, 2021): si chiama disaccoppiamento assoluto. La rassegna di Haberl e coautori (Environmental Research Letters 2020, 835 articoli selezionati) conclude che il disaccoppiamento relativo è frequente, quello assoluto di lungo periodo è raro, anche se di recente alcuni paesi industrializzati lo hanno ottenuto, e che ai ritmi osservati non si arriva a riduzioni grandi e rapide. Vogel e Hickel (Lancet Planetary Health 2023) esaminano 11 paesi ricchi che hanno disaccoppiato fra 2013 e 2019: a quel ritmo servirebbero in media più di 220 anni per tagliare le emissioni del 95%. Quest'ultimo confronto dipende da come si divide fra paesi il bilancio di carbonio che resta, che è una scelta di valori.",
+    "sources": [
+      {
+        "title": "Our World in Data (2021), Many countries have decoupled economic growth from CO₂ emissions",
+        "url": "https://ourworldindata.org/co2-gdp-decoupling"
+      },
+      {
+        "title": "Haberl et al. (2020), A systematic review of the evidence on decoupling of GDP, resource use and GHG emissions, part II, Environmental Research Letters 15",
+        "url": "https://iopscience.iop.org/article/10.1088/1748-9326/ab842a"
+      },
+      {
+        "title": "Vogel e Hickel (2023), Is green growth happening?, Lancet Planetary Health 7(9)",
+        "url": "https://researchonline.lse.ac.uk/id/eprint/120169/"
+      }
+    ],
+    "chart": "https://ourworldindata.org/grapher/co2-emissions-and-gdp"
+  },
+  {
+    "id": "lavoro-cura-donne",
+    "claim": "Le donne fanno molto più lavoro non pagato degli uomini",
+    "sides": [
+      "sinistra"
+    ],
+    "topic": "Lavoro",
+    "type": "empirico",
+    "verdict": "Vero a livello mondiale: circa tre quarti delle ore di cura non pagata sono svolte da donne.",
+    "evidence": "consenso",
+    "summary": "Il rapporto dell'Organizzazione internazionale del lavoro (ILO 2018), basato sulle indagini sull'uso del tempo, stima che le donne svolgano il 76,2% delle ore totali di lavoro di cura non pagato (che comprende i lavori di casa), più di tre volte gli uomini. Nei 23 paesi con dati nel tempo, il divario si è ridotto di soli 7 minuti al giorno in vent'anni. Limiti: la media mondiale nasconde grandi differenze fra paesi; il dato riguarda solo il lavoro non pagato, non la somma di lavoro pagato e non pagato; non dice quanto la divisione sia scelta o subita. Qui si riportano i numeri del comunicato ILO, non del rapporto completo. Il grafico (dati OCSE 2014) mostra il rapporto fra il tempo delle donne e quello degli uomini paese per paese.",
+    "sources": [
+      {
+        "title": "ILO (2018), comunicato sul rapporto Care work and care jobs for the future of decent work",
+        "url": "https://www.ilo.org/resource/news/ilo-calls-urgent-action-prevent-looming-global-care-crisis"
+      },
+      {
+        "title": "Our World in Data, Female-to-male ratio of time devoted to unpaid care work (dati OCSE)",
+        "url": "https://ourworldindata.org/grapher/female-to-male-ratio-of-time-devoted-to-unpaid-care-work"
+      }
+    ],
+    "chart": "https://ourworldindata.org/grapher/female-to-male-ratio-of-time-devoted-to-unpaid-care-work"
+  },
+  {
+    "id": "case-care-vincoli",
+    "claim": "Le case costano tanto perché le regole impediscono di costruire",
+    "sides": [
+      "liberista",
+      "pro-mercato"
+    ],
+    "topic": "Abitazione",
+    "type": "empirico",
+    "verdict": "In parte: in molte aree i prezzi superano di molto il costo di costruzione, ma quanto i vincoli spieghino gli aumenti è discusso.",
+    "evidence": "misto",
+    "summary": "Glaeser e Gyourko (Journal of Economic Perspectives 2018) leggono lo scarto fra prezzo di una casa e costo di produrla come una tassa implicita creata dalle regole: secondo loro l'evidenza suggerisce, senza provarlo in modo definitivo, che in molte aree USA questa tassa superi i danni che le nuove costruzioni causano ai vicini. Saiz (Quarterly Journal of Economics 2010) mostra che conta anche la geografia (pendenze, acqua) e che le regole a loro volta dipendono da prezzi e crescita della popolazione. Louie, Mondragon e Wieland (NBER 2025, working paper) mettono in dubbio la tesi: nelle città USA fra 2000 e 2020 la crescita dei redditi si accompagna alla stessa crescita di prezzi e di case indipendentemente da quanto l'offerta locale sia stimata rigida, e concludono che allentare i vincoli potrebbe non cambiare molto l'accessibilità. Il dibattito è aperto e riguarda dati americani.",
+    "sources": [
+      {
+        "title": "Glaeser e Gyourko (2018), The Economic Implications of Housing Supply, Journal of Economic Perspectives 32(1)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/jep.32.1.3"
+      },
+      {
+        "title": "Saiz (2010), The Geographic Determinants of Housing Supply, Quarterly Journal of Economics 125(3)",
+        "url": "https://econpapers.repec.org/article/oupqjecon/v_3a125_3ay_3a2010_3ai_3a3_3ap_3a1253-1296..htm"
+      },
+      {
+        "title": "Louie, Mondragon, Wieland (2025), Supply Constraints do not Explain House Price and Quantity Growth Across U.S. Cities, NBER Working Paper 33576",
+        "url": "https://www.nber.org/papers/w33576"
+      }
+    ],
+    "chart": ""
   }
 ]
