@@ -359,5 +359,124 @@
     "summary": "L'affermazione dipende da una teoria di che cosa renda legittimo possedere qualcosa: con i dati non si può dire che sia vera o falsa. Si possono discutere fatti empirici collegati, per esempio come i diritti di proprietà si leghino a investimenti e crescita, tema su cui la letteratura è dibattuta; questa scheda non lo riassume per non citare fonti non verificate.",
     "sources": [],
     "chart": ""
+  },
+  {
+    "id": "deficit-moneta-propria",
+    "claim": "Un paese con la propria moneta non deve preoccuparsi del deficit",
+    "sides": [
+      "sinistra"
+    ],
+    "topic": "Debito pubblico",
+    "type": "empirico",
+    "verdict": "Falso in questa forma: creare moneta evita di restare senza soldi, non l'inflazione né i limiti di risorse reali.",
+    "evidence": "consenso",
+    "summary": "Nel sondaggio del Clark Center del 13 marzo 2019 (economisti di università USA) nessuno è d'accordo con l'idea che chi si indebita nella propria moneta possa non preoccuparsi del deficit perché può sempre creare moneta: sul totale dei 38 che hanno risposto, 37 sono in disaccordo o fortemente in disaccordo e 1 non ha un'opinione. Alla seconda domanda (si può finanziare tutta la spesa reale che si vuole creando moneta) sono in disaccordo in 35 su 38, con 3 senza opinione (conteggi sui voti pubblicati). I commenti degli esperti indicano come vincolo l'inflazione. Limiti: è un parere di esperti, non una stima; la domanda formula la versione forte della tesi, e il sondaggio non dice quanto deficit sia sostenibile in un caso concreto, che dipende da tassi, crescita e fiducia in chi emette il debito.",
+    "sources": [
+      {
+        "title": "Clark Center, Modern Monetary Theory (sondaggio del 13 marzo 2019)",
+        "url": "https://www.kentclarkcenter.org/surveys/modern-monetary-theory/"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "tagli-tasse-si-ripagano",
+    "claim": "I tagli delle tasse si ripagano da soli",
+    "sides": [
+      "destra",
+      "liberista"
+    ],
+    "topic": "Tasse",
+    "type": "empirico",
+    "verdict": "Falso per i casi USA studiati: la crescita in più recupera solo una piccola parte del gettito perso.",
+    "evidence": "consenso",
+    "summary": "Nel sondaggio del Clark Center del 26 giugno 2012, su un taglio dell'imposta federale sul reddito USA fatto in quel momento, 28 esperti su 33 che hanno risposto sono in disaccordo o fortemente in disaccordo sul fatto che il gettito annuo sarebbe stato più alto entro cinque anni; nessuno è d'accordo (3 incerti, 2 senza opinione). Sull'effetto sul PIL invece le opinioni sono divise (14 d'accordo, 14 incerti): che un taglio possa aumentare il PIL non vuol dire che si ripaghi. Chodorow-Reich, Smith, Zidar e Zwick (NBER 2024) valutano il Tax Cuts and Jobs Act del 2017 per la parte sulle imprese: gli investimenti salgono (+20% per l'impresa con la variazione fiscale media), ma il gettito recuperato grazie alla crescita compensa solo 2 punti di un costo diretto pari al 41% del gettito societario precedente. Limiti: dati USA; con aliquote di partenza molto alte, o per basi imponibili molto mobili, il recupero può essere maggiore.",
+    "sources": [
+      {
+        "title": "Clark Center, Laffer Curve (sondaggio del 26 giugno 2012)",
+        "url": "https://www.kentclarkcenter.org/surveys/laffer-curve/"
+      },
+      {
+        "title": "Chodorow-Reich, Smith, Zidar, Zwick (2024), Tax Policy and Investment in a Global Economy, NBER Working Paper 32180",
+        "url": "https://www.nber.org/papers/w32180"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "inflazione-spesa-pubblica",
+    "claim": "L'inflazione del 2021-23 è colpa della spesa pubblica",
+    "sides": [
+      "destra",
+      "liberista"
+    ],
+    "topic": "Inflazione",
+    "type": "empirico",
+    "verdict": "In parte: gli aiuti pubblici hanno contribuito, soprattutto negli USA, ma non spiegano da soli un'inflazione che è stata mondiale.",
+    "evidence": "misto",
+    "summary": "Jordà, Liu, Nechio e Rivera-Reyes (San Francisco Fed, marzo 2022) confrontano gli USA con altri paesi avanzati e stimano che gli aiuti fiscali per la pandemia possano aver aggiunto circa 3 punti all'inflazione statunitense entro la fine del 2021; notano anche che senza quegli aiuti l'economia avrebbe rischiato la deflazione. È una stima basata su un modello semplice, non una misura diretta. Bernanke e Blanchard (NBER 2023) attribuiscono gran parte dell'impennata iniziata nel 2021 a shock sui prezzi (materie prime, settori con offerta bloccata) più che a un mercato del lavoro surriscaldato, i cui effetti però sono più persistenti; parte di quegli shock riflette una domanda forte. Per l'area euro la BCE (2023) indica come causa principale il rincaro dell'energia, in gran parte importata.",
+    "sources": [
+      {
+        "title": "Jordà et al. (2022), Why Is U.S. Inflation Higher than in Other Countries?, FRBSF Economic Letter 2022-07",
+        "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2022/03/why-is-us-inflation-higher-than-in-other-countries/"
+      },
+      {
+        "title": "Bernanke e Blanchard (2023), What Caused the US Pandemic-Era Inflation?, NBER Working Paper 31417",
+        "url": "https://www.nber.org/papers/w31417"
+      },
+      {
+        "title": "Arce, Hahn, Koester (2023), How tit-for-tat inflation can make everyone poorer, blog BCE",
+        "url": "https://www.ecb.europa.eu/press/blog/date/2023/html/ecb.blog.230330~00e522ecb5.en.html"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "inflazione-profitti",
+    "claim": "L'inflazione è colpa dell'avidità delle imprese",
+    "sides": [
+      "sinistra",
+      "critico del mercato"
+    ],
+    "topic": "Inflazione",
+    "type": "empirico",
+    "verdict": "In parte: nell'area euro i profitti hanno pesato molto più del solito nel 2022, ma questo non dimostra che la causa sia l'avidità.",
+    "evidence": "misto",
+    "summary": "Hansen, Toscani e Zhou (FMI, working paper 2023) scompongono l'aumento del deflatore dei consumi nell'area euro fra il primo trimestre 2022 e il primo 2023: i prezzi delle importazioni contano per il 40%, i profitti interni per il 45%. Gli stessi autori scrivono che i dati disponibili, limitati, non indicano un aumento diffuso dei margini di ricarico. Un'analisi sul blog della BCE (marzo 2023) trova che nel quarto trimestre 2022 i profitti unitari hanno contribuito per più della metà alle pressioni interne sui prezzi, in modo insolito per una fase di rallentamento. Sono scomposizioni contabili: dicono dove sono finiti gli aumenti, non perché. Domanda forte, offerta limitata e costi in rapida salita possono far salire i profitti senza che le imprese siano diventate più avide. Il risultato riguarda l'area euro e quel periodo.",
+    "sources": [
+      {
+        "title": "Hansen, Toscani, Zhou (2023), Euro Area Inflation after the Pandemic and Energy Shock, IMF Working Paper 2023/131",
+        "url": "https://econpapers.repec.org/paper/imfimfwpa/2023_2f131.htm"
+      },
+      {
+        "title": "Arce, Hahn, Koester (2023), How tit-for-tat inflation can make everyone poorer, blog BCE",
+        "url": "https://www.ecb.europa.eu/press/blog/date/2023/html/ecb.blog.230330~00e522ecb5.en.html"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "immigrati-criminalita",
+    "claim": "L'immigrazione fa aumentare la criminalità",
+    "sides": [
+      "destra",
+      "popolare"
+    ],
+    "topic": "Immigrazione",
+    "type": "empirico",
+    "verdict": "Per lo più falso sui tassi di criminalità locali, anche se in molti paesi gli stranieri sono sovrarappresentati fra i detenuti.",
+    "evidence": "misto",
+    "summary": "Sono due domande diverse. Marie e Pinotti (Journal of Economic Perspectives 2024) mostrano che in molti paesi ricchi gli immigrati pesano più fra gli autori di reati che nella popolazione: nei paesi confrontati il tasso di incarcerazione degli stranieri è in media il doppio di quello dei nativi (secondo gli autori, discriminazione e minore accesso alle pene alternative non bastano a spiegarlo). La rassegna degli studi causali, con nuovi dati internazionali, trova però che l'arrivo di immigrati non fa aumentare in modo significativo la criminalità nelle zone dove si stabiliscono, e che il permesso di soggiorno e di lavoro riduce la probabilità di delinquere. Negli USA il quadro è diverso: Abramitzky e coautori (NBER 2023, rivisto 2024) trovano che gli immigrati sono incarcerati meno dei nati negli USA da 150 anni, e oggi il 60% in meno. Limiti: gli effetti possono cambiare con il tipo di flusso, lo status legale e il paese.",
+    "sources": [
+      {
+        "title": "Marie e Pinotti (2024), Immigration and Crime: An International Perspective, Journal of Economic Perspectives 38(1)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/jep.38.1.181"
+      },
+      {
+        "title": "Abramitzky, Boustan, Jácome, Pérez, Torres (2024), Law-Abiding Immigrants: The Incarceration Gap Between Immigrants and the US-born, 1870-2020, NBER Working Paper 31440",
+        "url": "https://www.nber.org/papers/w31440"
+      }
+    ],
+    "chart": ""
   }
 ]
