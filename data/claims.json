@@ -609,5 +609,139 @@
       }
     ],
     "chart": ""
+  },
+  {
+    "id": "privato-piu-efficiente",
+    "claim": "Il privato è sempre più efficiente del pubblico",
+    "sides": [
+      "liberista",
+      "pro-mercato"
+    ],
+    "topic": "Proprietà",
+    "type": "empirico",
+    "verdict": "Falso come regola generale: nelle aziende privatizzate i miglioramenti sono frequenti, ma in servizi locali come acqua e rifiuti non si trovano risparmi sistematici.",
+    "evidence": "misto",
+    "summary": "La rassegna di Megginson e Netter (Journal of Economic Literature 2001) sulle aziende di Stato privatizzate conclude che nella maggior parte dei contesti la privatizzazione funziona: le imprese diventano più efficienti, più redditizie e finanziariamente più solide. Bel, Fageda e Warner (Journal of Policy Analysis and Management 2010) fanno una meta-regressione di tutti gli studi econometrici su distribuzione dell'acqua e raccolta dei rifiuti e non trovano un effetto di risparmio dovuto alla gestione privata: le differenze fra studi dipendono dal periodo, dal tipo di servizio e dal contesto delle regole. Il punto sembra essere quanto il mercato sia concorrenziale e come sia fatto il contratto più che il solo proprietario, ma la risposta cambia da settore a settore. Limiti: la prima rassegna è del 2001 e riguarda soprattutto efficienza e conti delle imprese, non prezzi, qualità o accesso per gli utenti.",
+    "sources": [
+      {
+        "title": "Megginson e Netter (2001), From State to Market: A Survey of Empirical Studies on Privatization, Journal of Economic Literature 39(2)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/jel.39.2.321"
+      },
+      {
+        "title": "Bel, Fageda, Warner (2010), Is private production of public services cheaper than public production?, Journal of Policy Analysis and Management 29(3)",
+        "url": "https://econpapers.repec.org/article/wlyjpamgt/v_3a29_3ay_3a2010_3ai_3a3_3ap_3a553-577.htm"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "tasse-ricchi-fuga",
+    "claim": "Se alzi le tasse ai ricchi, se ne vanno",
+    "sides": [
+      "destra",
+      "liberista"
+    ],
+    "topic": "Tasse",
+    "type": "empirico",
+    "verdict": "In parte: alcuni gruppi molto mobili rispondono alle tasse, ma fra i milionari nel loro insieme la fuga osservata è piccola.",
+    "evidence": "misto",
+    "summary": "Fra i calciatori in 14 paesi europei dal 1985 le aliquote più alte sui redditi più alti spostano sensibilmente dove giocano, soprattutto gli stranieri (Kleven, Landais e Saez, American Economic Review 2013). Anche gli scienziati di punta USA si spostano fra Stati in risposta alle imposte (Moretti e Wilson, American Economic Review 2017). Ma su tutti i redditi da oltre un milione di dollari negli USA, in 13 anni di dichiarazioni, Young e coautori (American Sociological Review 2016) trovano che la migrazione risponde alle aliquote ma in misura piccola, con poco effetto sulla base imponibile, e che il segnale dipende dagli spostamenti verso la Florida. La rassegna di Kleven e coautori (Journal of Economic Perspectives 2020) conclude che alcuni segmenti, come redditi alti e professioni poco legate a un luogo, possono rispondere molto, e che la risposta non è fissa: dipende da quanto è grande il territorio che tassa e da quanto i paesi si coordinano. Limiti: spostamenti fra Stati americani non sono come quelli fra paesi, e la fuga di capitali o di redditi senza trasferirsi è un'altra cosa.",
+    "sources": [
+      {
+        "title": "Kleven, Landais, Muñoz, Stantcheva (2020), Taxation and Migration: Evidence and Policy Implications, Journal of Economic Perspectives 34(2)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/jep.34.2.119"
+      },
+      {
+        "title": "Kleven, Landais, Saez (2013), Taxation and International Migration of Superstars, American Economic Review 103(5)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.103.5.1892"
+      },
+      {
+        "title": "Moretti e Wilson (2017), The Effect of State Taxes on the Geographical Location of Top Earners, American Economic Review 107(7)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20150508"
+      },
+      {
+        "title": "Young, Varner, Lurie, Prisinzano (2016), Millionaire Migration and Taxation of the Elite, American Sociological Review 81(3) (copia su un sito di Berkeley)",
+        "url": "https://eml.berkeley.edu/~saez/course/Millionaire_Migration_and_the_Taxtion_of_the_Elite.pdf"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "regola-4-per-cento",
+    "claim": "Con la regola del 4% i risparmi per la pensione non finiscono",
+    "sides": [
+      "popolare"
+    ],
+    "topic": "Finanza personale",
+    "type": "empirico",
+    "verdict": "Non è garantito: la regola viene dalla storia dei mercati USA; con i dati di molti paesi il rischio di restare senza soldi è più alto.",
+    "evidence": "misto",
+    "summary": "La regola dice: il primo anno si preleva il 4% del capitale, poi la stessa cifra aggiornata con l'inflazione. Lo studio 'Trinity' del 1998, sui dati USA, trovava che con metà azioni e metà obbligazioni il 4% sarebbe durato nel 95% dei periodi storici di 30 anni. Pfau (Journal of Financial Planning 2015), con dati fino al 2014 e obbligazioni di Stato a media scadenza, trova 100% su 30 anni, 86% su 40 anni, 68% prelevando il 5% e 43% il 6%, e avverte che queste percentuali storiche non sono la probabilità di successo di chi va in pensione oggi. Anarkulova, Cederburg, O'Doherty e Sias (Journal of Pension Economics and Finance 2025) usano i rendimenti di 38 paesi sviluppati: per una coppia di 65 anni disposta a un rischio del 5% di finire i soldi, il prelievo è di solo il 2,31% l'anno. Il risultato dipende dal campione di paesi e anni e dalle ipotesi (portafoglio, durata, spesa rigida o adattabile).",
+    "sources": [
+      {
+        "title": "Pfau (2015), Sustainable Retirement Spending with Low Interest Rates: Updating the Trinity Study, Journal of Financial Planning",
+        "url": "https://www.financialplanningassociation.org/article/journal/AUG15-sustainable-retirement-spending-low-interest-rates-updating-trinity-study"
+      },
+      {
+        "title": "Anarkulova, Cederburg, O'Doherty, Sias (2025), The safe withdrawal rate: evidence from a broad sample of developed markets, Journal of Pension Economics and Finance 24(3)",
+        "url": "https://www.cambridge.org/core/journals/journal-of-pension-economics-and-finance/article/safe-withdrawal-rate-evidence-from-a-broad-sample-of-developed-markets/5D6C1EBBAFE135FC27D236C9F46E677F"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "lavoro-salariato-sfruttamento",
+    "claim": "Il lavoro salariato è sfruttamento",
+    "sides": [
+      "sinistra",
+      "critico del mercato"
+    ],
+    "topic": "Lavoro",
+    "type": "normativo",
+    "verdict": "Nessun verdetto: dipende da che cosa si considera uno scambio giusto; alcuni fatti collegati si possono misurare.",
+    "evidence": "non empirico",
+    "summary": "Se pagare a un lavoratore meno del valore che produce sia sfruttamento dipende da una teoria del valore e della giustizia: i dati non lo decidono. Alcuni fatti che entrano nella discussione: (1) la quota del reddito che va al lavoro nel mondo è scesa in modo significativo dai primi anni Ottanta, nella grande maggioranza dei paesi e dei settori; secondo Karabarbounis e Neiman circa metà del calo si spiega con il minor prezzo dei beni di investimento. (2) I datori di lavoro possono avere potere nel fissare i salari, perché i lavoratori non cambiano posto senza costi: una meta-analisi di 1.320 stime da 53 studi (Sokolova e Sorensen, ILR Review 2021) trova che quanto sia grande cambia molto con il metodo di stima e segnala pubblicazione selettiva dei risultati. (3) Nello stesso periodo la povertà estrema mondiale è scesa dal 43,4% nel 1990 a circa il 10% nel 2025 (stima, soglia di 3 dollari al giorno). Nessuno dei tre fatti, da solo, dice se il rapporto di lavoro salariato sia giusto.",
+    "sources": [
+      {
+        "title": "Karabarbounis e Neiman (2013), The Global Decline of the Labor Share, NBER Working Paper 19136",
+        "url": "https://www.nber.org/papers/w19136"
+      },
+      {
+        "title": "Sokolova e Sorensen (2021), Monopsony in Labor Markets: A Meta-Analysis, ILR Review 74(1)",
+        "url": "https://econpapers.repec.org/article/saeilrrev/v_3a74_3ay_3a2021_3ai_3a1_3ap_3a27-55.htm"
+      },
+      {
+        "title": "Our World in Data, Share of population living in extreme poverty (dati World Bank PIP)",
+        "url": "https://ourworldindata.org/grapher/share-of-population-in-extreme-poverty"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "tasse-furto",
+    "claim": "La tassazione è un furto",
+    "sides": [
+      "liberista"
+    ],
+    "topic": "Tasse",
+    "type": "normativo",
+    "verdict": "Nessun verdetto: dipende da che cosa si considera legittimamente proprio prima delle tasse; alcuni fatti collegati si possono misurare.",
+    "evidence": "non empirico",
+    "summary": "Dire che un'imposta approvata secondo la legge sia un furto presuppone una teoria dei diritti di proprietà e del consenso: i dati non la confermano né la smentiscono. Alcuni fatti che entrano nella discussione: (1) il prelievo è molto diverso da paese a paese: nel 2025 le entrate fiscali erano in media il 34,2% del PIL nei paesi OCSE, dal 19,0% del Messico al 44,2% della Francia (OCSE, dicembre 2026). (2) Tasse e trasferimenti riducono la disuguaglianza dei redditi, in misura molto diversa fra paesi (Our World in Data, 2023). (3) Le tasse cambiano anche i comportamenti, per esempio dove vivono alcuni gruppi ad alto reddito (scheda sulle tasse ai ricchi). Questi fatti aiutano a discutere quanto e come tassare, non se tassare sia in sé legittimo.",
+    "sources": [
+      {
+        "title": "OCSE (10 dicembre 2026), Labour taxes push tax revenues in OECD countries to new high in 2025",
+        "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/labour-taxes-push-tax-revenues-in-oecd-countries-to-new-high-in-2025.html"
+      },
+      {
+        "title": "Our World in Data, Income inequality before and after taxes: how much do countries redistribute income?",
+        "url": "https://ourworldindata.org/income-inequality-before-and-after-taxes"
+      },
+      {
+        "title": "Kleven, Landais, Muñoz, Stantcheva (2020), Taxation and Migration: Evidence and Policy Implications, Journal of Economic Perspectives 34(2)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/jep.34.2.119"
+      }
+    ],
+    "chart": ""
   }
 ]
