@@ -13,7 +13,9 @@
 - [x] Terza tornata: 15 affermazioni (30 totali), 7 sinistra/critico, 7 destra/mercato, 1 popolare
 - [x] Leggere le 15 nuove schede prima del merge (Alessio)
 - [x] Quarta tornata: 10 affermazioni (40 totali): 17 destra/mercato, 16 sinistra/critico, 7 popolari
-- [ ] Cercare altre tesi di destra/mercato che reggono (es. prezzi di mercato contro pianificazione, libertà economica e politica): nella quarta tornata le due provate reggono solo in parte
+- [x] Quinta tornata: 6 tesi di mercato (46 totali)
+- [ ] Tesi di destra/mercato che reggono: nella quinta tornata regge bene solo quella sui sussidi di disoccupazione, le altre in parte o no
+- [ ] Leggere le 6 schede della PR impilata, dopo la #6 (Alessio)
 - [ ] Leggere le schede nuove e quelle modificate prima del merge della PR #6 (Alessio)
 - [x] Fatti empirici aggiunti a `proprieta-furto`
 - [x] Schede vecchie con fonti deboli o dati superati: aggiornate (SPIVA 2025, aiuti 2025, WIR 2026, affitto e dividendi con fonti lette)
@@ -37,6 +39,7 @@
 - Limite: spglobal e CBO bloccano il fetch automatico (403); le cifre SPIVA 2025 sono state lette in una copia del PDF, il link nella scheda è quello ufficiale.
 
 ## Log
+- 2026-12-25: aggiunte 6 schede di mercato (46 totali) sul branch `claude/claims-batch-5`, PR impilata sulla #6
 - 2026-12-25: aggiornate 8 schede online e aggiunte 10 (40 totali) sul branch `claude/claims-batch-4`, PR #6 in attesa di lettura
 - 2026-12-24: terza tornata, 15 affermazioni (30 totali) lette da Alessio e unite a `main` (PR #5); `claims.json` ora caricato con `?v=`
 - 2026-12-24: pulsante chiaro/scuro (`theme.js` di site-notes, all'inizio segue il sistema); widget note 2.1: sulla pagina resta solo il pulsante Feedback, i link al sito personale stanno nel pannello
