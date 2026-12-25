@@ -13,6 +13,7 @@
 - [x] Terza tornata: 15 affermazioni (30 totali), 7 sinistra/critico, 7 destra/mercato, 1 popolare
 - [x] Leggere le 15 nuove schede prima del merge (Alessio)
 - [x] Quarta tornata: 10 affermazioni (40 totali): 17 destra/mercato, 16 sinistra/critico, 7 popolari
+- [ ] Cercare altre tesi di destra/mercato che reggono (es. prezzi di mercato contro pianificazione, libertà economica e politica): nella quarta tornata le due provate reggono solo in parte
 - [ ] Leggere le schede nuove e quelle modificate prima del merge della PR #6 (Alessio)
 - [x] Fatti empirici aggiunti a `proprieta-furto`
 - [x] Schede vecchie con fonti deboli o dati superati: aggiornate (SPIVA 2025, aiuti 2025, WIR 2026, affitto e dividendi con fonti lette)
@@ -33,7 +34,7 @@
 - **Dump AI scartati come fonti**: i file in `sources/raw-ai-dumps/` hanno citazioni senza URL e alcune "realtà" di parte; usati solo come lista di affermazioni.
 - **Widget Feedback**: copia identica di `site-notes/widget/notes-widget.js` (non modificarla qui).
 - Fonti della terza tornata lette come abstract o comunicato: NBER, AEA ed econpapers, Anarkulova (Cambridge), Vogel e Hickel (LSE), ILO (comunicato, non il rapporto), Trinity 1998 (tramite Pfau 2015). Testo completo aperto, letti solo i passaggi citati: Marie e Pinotti (copia su archive.org), Haberl, Young (copia su un sito di Berkeley).
-- Limite: SPIVA e CBO bloccano il fetch automatico (403); per SPIVA le cifre precise non sono state ricontrollate sul PDF, quindi la scheda cita solo la conclusione qualitativa.
+- Limite: spglobal e CBO bloccano il fetch automatico (403); le cifre SPIVA 2025 sono state lette in una copia del PDF, il link nella scheda è quello ufficiale.
 
 ## Log
 - 2026-12-25: aggiornate 8 schede online e aggiunte 10 (40 totali) sul branch `claude/claims-batch-4`, PR #6 in attesa di lettura
