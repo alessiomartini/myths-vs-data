@@ -1014,5 +1014,139 @@
       }
     ],
     "chart": ""
+  },
+  {
+    "id": "tetti-ai-prezzi",
+    "claim": "Un tetto ai prezzi crea scarsità e sprechi",
+    "sides": [
+      "liberista",
+      "pro-mercato"
+    ],
+    "topic": "Mercati",
+    "type": "empirico",
+    "verdict": "Nel caso studiato sotto (gas naturale negli USA) il tetto ha avuto costi grandi; quanto valga altrove dipende dal mercato e dal tetto.",
+    "evidence": "misto",
+    "summary": "Quando un tetto tiene il prezzo sotto quello di mercato e la domanda supera l'offerta, il bene non va necessariamente a chi lo valuta di più. Davis e Kilian (NBER 2008) misurano questo costo per il gas naturale delle famiglie USA, soggetto a tetti fra il 1954 e il 1989: in media 4,6 miliardi di dollari l'anno dagli anni Cinquanta, con il risultato di circa triplicare le stime precedenti della perdita netta di benessere per i consumatori. Limiti: un solo mercato e un risultato che si appoggia a un modello della domanda; con un venditore che ha potere di mercato la teoria prevede che un tetto ben scelto possa anche non creare scarsità. Per gli affitti c'è una scheda a parte. È stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Davis e Kilian (2008), The Allocative Cost of Price Ceilings in the U.S. Residential Market for Natural Gas, NBER Working Paper 14030",
+        "url": "https://www.nber.org/papers/w14030"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "pianificazione-contro-mercato",
+    "claim": "La pianificazione centrale funziona peggio del mercato",
+    "sides": [
+      "liberista",
+      "pro-mercato",
+      "destra"
+    ],
+    "topic": "Mercati",
+    "type": "empirico",
+    "verdict": "Per l'Unione Sovietica dal 1960 in poi i dati lo indicano; è però un caso storico, non un esperimento controllato.",
+    "evidence": "misto",
+    "summary": "Easterly e Fischer (NBER 1994) confrontano la crescita sovietica con quella di altri paesi: fra 1960 e 1989, a parità di investimenti e capitale umano, è stata la peggiore del mondo, e il divario è aumentato nel tempo. Lo spiegano soprattutto con la difficoltà di sostituire lavoro con capitale, che ha fatto rendere sempre meno i nuovi investimenti, e citano indizi che anche le spese militari abbiano pesato. Limiti: un solo paese; l'abstract riguarda il rallentamento dal 1950 e non valuta il periodo precedente né altre forme di intervento pubblico, come quelle delle economie miste. È stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Easterly e Fischer (1994), The Soviet Economic Decline: Historical and Republican Data, NBER Working Paper 4735",
+        "url": "https://www.nber.org/papers/w4735"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "liberta-economica-politica",
+    "claim": "La libertà economica porta alla libertà politica",
+    "sides": [
+      "liberista",
+      "pro-mercato"
+    ],
+    "topic": "Mercati",
+    "type": "empirico",
+    "verdict": "Le due riforme si rafforzano a vicenda, ma i dati non mostrano che la prima produca la seconda: la sequenza indica piuttosto il contrario.",
+    "evidence": "misto",
+    "summary": "Giavazzi e Tabellini (NBER 2004) studiano i paesi che hanno aperto l'economia (misurata soprattutto con l'apertura al commercio) e quelli diventati democrazie. Trovano effetti che si rinforzano nei due sensi; i tempi suggeriscono che sia più probabile che la democratizzazione porti alla liberalizzazione economica che non l'inverso, anche se gli autori non escludono l'altra direzione. La sequenza però conta: i paesi che prima liberalizzano e poi diventano democrazie vanno molto meglio, in quasi tutti gli aspetti, di quelli che fanno il contrario. Limiti: confronto fra paesi, non un esperimento, e una misura ristretta di libertà economica. È stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Giavazzi e Tabellini (2004), Economic and Political Liberalizations, NBER Working Paper 10657 (poi Journal of Monetary Economics)",
+        "url": "https://www.nber.org/papers/w10657"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "sussidi-disoccupazione",
+    "claim": "I sussidi di disoccupazione allungano la disoccupazione",
+    "sides": [
+      "destra",
+      "liberista"
+    ],
+    "topic": "Lavoro",
+    "type": "empirico",
+    "verdict": "Vero in media: sussidi più alti o più lunghi riducono il lavoro cercato o accettato; il lavoro trovato può però essere migliore.",
+    "evidence": "consenso",
+    "summary": "Schmieder e von Wachter (NBER 2016), in una rassegna basata in gran parte su studi con buoni disegni e dati amministrativi, confermano gli effetti negativi sull'offerta di lavoro già trovati in precedenza; avvertono però che queste stime misurano in modo imperfetto il vero effetto di disincentivo e il costo per la società. Nekoei e Weber (American Economic Review 2017), sfruttando in Austria una soglia d'età, trovano che sussidi più lunghi alzano il salario del nuovo lavoro, grazie a imprese migliori: si cerca di più il posto giusto. Che il sussidio convenga dipende anche da quanto protegge chi perde il lavoro, che qui non è valutato. Di entrambi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Schmieder e von Wachter (2016), The Effects of Unemployment Insurance Benefits: New Evidence and Interpretation, NBER Working Paper 22564",
+        "url": "https://www.nber.org/papers/w22564"
+      },
+      {
+        "title": "Nekoei e Weber (2017), Does Extending Unemployment Benefits Improve Job Quality?, American Economic Review 107(2)",
+        "url": "https://econpapers.repec.org/RePEc:aea:aecrev:v:107:y:2017:i:2:p:527-61"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "tasse-imprese-investimenti",
+    "claim": "Tagliare le tasse sulle imprese fa aumentare gli investimenti",
+    "sides": [
+      "destra",
+      "liberista"
+    ],
+    "topic": "Tasse",
+    "type": "empirico",
+    "verdict": "Dipende da quale tassa: la riforma USA del 2017 sugli utili d'impresa li ha aumentati, il taglio del 2003 sui dividendi no.",
+    "evidence": "misto",
+    "summary": "Chodorow-Reich, Smith, Zidar e Zwick (NBER 2024) valutano la riforma USA del 2017 (Tax Cuts and Jobs Act): per le imprese con la variazione fiscale media l'investimento interno sale del 20% rispetto allo scenario senza cambiamenti. Nel loro modello l'effetto di lungo periodo sul capitale interno è del 7%, e la crescita recupera solo 2 punti di un costo diretto pari al 41% del gettito societario di prima: il taglio non si ripaga da solo. Yagan (NBER 2015) studia il taglio dell'imposta sui dividendi del 2003 e stima un effetto nullo su investimenti e retribuzioni. Limiti: due riforme statunitensi e due tasse diverse; il lungo periodo viene da un modello. Di entrambi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Chodorow-Reich, Smith, Zidar, Zwick (2024), Tax Policy and Investment in a Global Economy, NBER Working Paper 32180",
+        "url": "https://www.nber.org/papers/w32180"
+      },
+      {
+        "title": "Yagan (2015), Capital Tax Reforms and the Real Economy: The Effects of the 2003 Dividend Tax Cut, NBER Working Paper 21003",
+        "url": "https://www.nber.org/papers/w21003"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "sussidi-agricoli-poveri",
+    "claim": "I sussidi agricoli dei paesi ricchi danneggiano i paesi poveri",
+    "sides": [
+      "liberista",
+      "sinistra",
+      "critico del mercato"
+    ],
+    "topic": "Globalizzazione",
+    "type": "empirico",
+    "verdict": "Non in modo generale: conta se un paese o una famiglia compra o vende i prodotti sussidiati, e gli studi non concordano.",
+    "evidence": "misto",
+    "summary": "McMillan, Zwane e Ashraf (NBER 2005) trovano che la maggior parte dei paesi poveri importa più di quanto esporti dei cibi molto sostenuti dai paesi OCSE, e nel confronto fra paesi non trovano che quelle politiche peggiorino la povertà; secondo gli autori, ridurre i sussidi alzando i prezzi mondiali danneggerebbe probabilmente i paesi più poveri, con poco effetto sui contadini più poveri. Anderson, Martin e van der Mensbrugghe (2006) simulano invece l'eliminazione di tutte le distorsioni al commercio di merci, sussidi agricoli compresi, e trovano più occupazione e redditi agricoli nei paesi in via di sviluppo, anche se alcuni importatori di cibo ci rimettono nelle ragioni di scambio. I due studi non misurano la stessa cosa: il secondo è una simulazione di una liberalizzazione molto più ampia. Di entrambi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "McMillan, Zwane, Ashraf (2005), My Policies or Yours: Does OECD Support for Agriculture Increase Poverty in Developing Countries?, NBER Working Paper 11289",
+        "url": "https://www.nber.org/papers/w11289"
+      },
+      {
+        "title": "Anderson, Martin, van der Mensbrugghe (2006), Distortions to World Trade: Impacts on Agricultural Markets and Farm Incomes",
+        "url": "https://econpapers.repec.org/RePEc:oup:revage:v:28:y:2006:i:2:p:168-194."
+      }
+    ],
+    "chart": ""
   }
 ]
