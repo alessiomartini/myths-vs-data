@@ -15,8 +15,7 @@
 - [x] Quarta tornata: 10 affermazioni (40 totali): 17 destra/mercato, 16 sinistra/critico, 7 popolari
 - [x] Quinta tornata: 6 tesi di mercato (46 totali)
 - [ ] Tesi di destra/mercato che reggono: nella quinta tornata regge bene solo quella sui sussidi di disoccupazione, le altre in parte o no
-- [ ] Leggere le 6 schede della PR impilata, dopo la #6 (Alessio)
-- [ ] Leggere le schede nuove e quelle modificate prima del merge della PR #6 (Alessio)
+- [x] Schede delle PR #6 e #7 approvate da Alessio e messe online
 - [x] Fatti empirici aggiunti a `proprieta-furto`
 - [x] Schede vecchie con fonti deboli o dati superati: aggiornate (SPIVA 2025, aiuti 2025, WIR 2026, affitto e dividendi con fonti lette)
 - [x] Per ogni affermazione normativa: elenco dei fatti empirici sottostanti
@@ -39,6 +38,7 @@
 - Limite: spglobal e CBO bloccano il fetch automatico (403); le cifre SPIVA 2025 sono state lette in una copia del PDF, il link nella scheda è quello ufficiale.
 
 ## Log
+- 2026-12-25: PR #6 e #7 unite, 46 schede online
 - 2026-12-25: aggiunte 6 schede di mercato (46 totali) sul branch `claude/claims-batch-5`, PR impilata sulla #6
 - 2026-12-25: aggiornate 8 schede online e aggiunte 10 (40 totali) sul branch `claude/claims-batch-4`, PR #6 in attesa di lettura
 - 2026-12-24: terza tornata, 15 affermazioni (30 totali) lette da Alessio e unite a `main` (PR #5); `claims.json` ora caricato con `?v=`
