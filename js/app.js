@@ -49,6 +49,6 @@
     });
     if (!n) list.appendChild(el('p', '', 'Nessuna affermazione con questi filtri.'));
   }
-  fetch('data/claims.json?v=2').then(function (r) { return r.json(); }).then(function (d) { claims = d; fill(); render(); })
+  fetch('data/claims.json?v=3').then(function (r) { return r.json(); }).then(function (d) { claims = d; fill(); render(); })
     .catch(function () { list.textContent = 'Impossibile caricare i dati (usa un server locale: python -m http.server).'; });
 })();

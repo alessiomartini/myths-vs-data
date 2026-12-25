@@ -28,17 +28,17 @@
     ],
     "topic": "Debito pubblico",
     "type": "empirico",
-    "verdict": "Falso: gli aiuti esteri sono circa l'1% del bilancio federale USA, troppo poco per incidere sul debito.",
+    "verdict": "Falso: gli aiuti esteri sono fra lo 0,6% (2025) e l'1,5% (2023) del bilancio federale USA, troppo poco per incidere sul debito.",
     "evidence": "consenso",
-    "summary": "Il Congressional Research Service stima gli aiuti esteri USA in circa l'1% del bilancio federale (48,18 miliardi di dollari nell'anno fiscale 2019) e in circa il 3,9% della spesa discrezionale (anno fiscale 2022). Un sondaggio KFF del 2025 mostra che gli americani stimano in media il 26% e solo l'11% indica l'1% o meno. Tagliare tutti gli aiuti non chiuderebbe il deficit; se sia giusto darli o no è invece una questione di valori (affermazione normativa a parte).",
+    "summary": "Il Congressional Research Service (aggiornamento del 18 dicembre 2026) stima che nell'anno fiscale 2025 gli USA abbiano impegnato 48,3 miliardi di dollari in aiuti esteri: circa lo 0,6% del bilancio federale e il 2,6% della spesa discrezionale. Nel 2023, prima dei tagli del 2025 e con gli aiuti straordinari all'Ucraina, erano 99,9 miliardi, circa l'1,5%. I dati 2025 non sono completi per alcuni dipartimenti. Un sondaggio KFF del 2025 mostra che gli americani stimano in media il 26% e solo l'11% indica l'1% o meno. Tagliare tutti gli aiuti non chiuderebbe il deficit; se sia giusto darli o no è invece una questione di valori.",
     "sources": [
       {
-        "title": "CRS, Foreign Assistance: An Introduction to U.S. Programs and Policy (R40213)",
-        "url": "https://www.everycrsreport.com/reports/R40213.html"
+        "title": "CRS IF10183, U.S. Foreign Assistance (aggiornato il 18 dicembre 2026)",
+        "url": "https://www.everycrsreport.com/reports/IF10183.html"
       },
       {
-        "title": "CRS Insight IF10183 (novembre 2024)",
-        "url": "https://www.everycrsreport.com/files/2024-11-01_IF10183_a94ece50e7d0f5015b2087aabd23ec7335dfec37.html"
+        "title": "CRS IF10183 (versione di agosto 2025, dati 2023)",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10183/IF10183.17.pdf"
       },
       {
         "title": "KFF, sondaggio su USAID e aiuti esteri (marzo 2025)",
@@ -57,11 +57,15 @@
     "type": "empirico",
     "verdict": "Fuorviante: replicano il mercato, ma nel lungo periodo la maggior parte dei fondi attivi fa peggio.",
     "evidence": "consenso",
-    "summary": "Il rapporto SPIVA di S&P Dow Jones Indices confronta ogni anno i fondi attivi con i loro indici. Nell'edizione a fine 2024, su 15 anni nessuna categoria ha visto la maggioranza dei gestori attivi battere il proprio benchmark. Un indice è dunque 'medio' prima dei costi, ma dopo i costi batte la maggioranza dei gestori attivi. Limiti: SPIVA copre fondi USA, alcuni anni e categorie vedono i gestori attivi andare meglio, e i gestori vincenti non sono identificabili in anticipo (la persistenza è debole). Le cifre esatte per categoria non sono state ricontrollate sul PDF: consultare il rapporto.",
+    "summary": "Il rapporto SPIVA di S&P Dow Jones Indices confronta ogni anno i fondi attivi con i loro indici. Nell'edizione a fine 2025, su 15 anni ha fatto peggio del proprio indice l'89,9% dei fondi USA ad alta capitalizzazione (contro l'S&P 500), e la maggioranza dei fondi ha fatto peggio in tutte le 18 categorie azionarie della tabella, da circa il 76% al 98%. Pesa anche la sopravvivenza: dei 1.082 fondi ad alta capitalizzazione esistenti 15 anni prima ne restava circa la metà. Un indice è dunque 'medio' prima dei costi, ma dopo i costi batte la maggior parte dei gestori attivi. Limiti: SPIVA riguarda qui fondi USA; in singoli anni alcune categorie vanno meglio (nel 2025 solo il 40,7% dei fondi a bassa capitalizzazione ha fatto peggio dell'indice); il rapporto è di chi vende gli indici. Le cifre sono state lette in una copia del PDF.",
     "sources": [
       {
-        "title": "S&P Dow Jones Indices, SPIVA U.S. Year-End 2024",
-        "url": "https://www.spglobal.com/spdji/en/spiva/article/spiva-us-year-end-2024"
+        "title": "S&P Dow Jones Indices, SPIVA U.S. Scorecard Year-End 2025 (PDF)",
+        "url": "https://www.spglobal.com/spdji/en/documents/spiva/spiva-us-year-end-2025.pdf"
+      },
+      {
+        "title": "S&P Dow Jones Indices, pagina SPIVA",
+        "url": "https://www.spglobal.com/spdji/en/research-insights/spiva/"
       }
     ],
     "chart": ""
@@ -137,11 +141,15 @@
     "type": "empirico",
     "verdict": "Dipende: anche la proprietà ha costi che non si recuperano (interessi, tasse, manutenzione), e il confronto cambia con prezzi, tassi e anni di permanenza.",
     "evidence": "misto",
-    "summary": "Chi paga l'affitto non accumula patrimonio immobiliare, ma chi compra paga interessi del mutuo, imposte sull'immobile, manutenzione e costi di transazione, che non tornano indietro, e rinuncia al rendimento che avrebbe avuto investendo altrove l'anticipo. Beracha e Johnson (Real Estate Economics 2012) confrontano comprare e affittare su oltre 30 anni di dati USA: per la maggior parte del periodo studiato, affittare e investire la differenza avrebbe lasciato più ricchezza che comprare; l'acquisto resta però conveniente se la differenza non viene davvero investita (la casa funziona anche da risparmio forzato). Il risultato dipende dall'andamento dei prezzi delle case, dai tassi del mutuo, dalla durata di permanenza e dalle regole fiscali: lo studio è americano e non si trasferisce automaticamente all'Italia. L'abstract sul sito dell'editore non è accessibile: la sintesi si basa sulla pagina bibliografica e su un comunicato dell'università (FIU), non sul testo dell'articolo.",
+    "summary": "Chi paga l'affitto non accumula patrimonio immobiliare, ma chi compra paga interessi del mutuo, imposte sull'immobile, manutenzione e costi di transazione, che non tornano indietro, e rinuncia al rendimento che avrebbe avuto investendo altrove l'anticipo. Beracha e Johnson (Real Estate Economics 2012) simulano comprare o affittare negli USA fra 1978 e 2009, con una permanenza di otto anni: per la maggior parte del periodo affittare avrebbe lasciato più ricchezza, a condizione che chi affitta reinvesta sempre la differenza, almeno al tasso senza rischio. Gli autori notano che la proprietà funziona anche da risparmio forzato, e che alla fine del periodo studiato le condizioni erano tornate a favore dell'acquisto. Dall'altra parte, Sinai e Souleles (2005) mostrano che possedere casa protegge dal rischio che l'affitto salga, e che questo conta di più per chi prevede di restare a lungo. Il risultato dipende da prezzi, tassi, permanenza e regole fiscali: sono studi americani, che non si trasferiscono automaticamente all'Italia. L'articolo di Beracha e Johnson è stato letto in una copia in rete; di Sinai e Souleles solo l'abstract.",
     "sources": [
       {
         "title": "Beracha e Johnson (2012), Lessons from Over 30 Years of Buy versus Rent Decisions, Real Estate Economics 40(2)",
         "url": "https://econpapers.repec.org/RePEc:bla:reesec:v:40:y:2012:i:2:p:217-247"
+      },
+      {
+        "title": "Sinai e Souleles (2003), Owner-Occupied Housing as a Hedge Against Rent Risk, NBER Working Paper 9462 (poi QJE 2005)",
+        "url": "https://www.nber.org/papers/w9462"
       }
     ],
     "chart": ""
@@ -156,8 +164,12 @@
     "type": "empirico",
     "verdict": "Fuorviante: quando l'azienda stacca il dividendo il prezzo dell'azione cala, in teoria dello stesso importo; il dividendo sposta valore, non lo crea.",
     "evidence": "consenso",
-    "summary": "Nel modello di Miller e Modigliani (Journal of Business 1961), in mercati perfetti (senza tasse né costi di transazione) la politica dei dividendi non cambia il valore dell'impresa: pagare un dividendo equivale a vendere una parte dell'azione, e l'investitore può ottenere lo stesso flusso vendendo azioni ('dividendo fai da te'). Elton e Gruber (Review of Economics and Statistics 1970) studiano il prezzo al giorno dello stacco: il calo è tipicamente inferiore al dividendo, e lo spiegano con il diverso trattamento fiscale di dividendi e plusvalenze. Quindi il dividendo non è un guadagno 'in più' rispetto al rendimento totale (dividendi più variazione di prezzo); può però convenire o no a seconda delle tasse e delle preferenze di chi investe (ad esempio chi vuole un reddito regolare senza vendere). Le pagine delle fonti riportano solo titolo e autori: le conclusioni sono quelle note della letteratura, non lette qui sul testo.",
+    "summary": "Nel modello di Miller e Modigliani (Journal of Business 1961), in mercati perfetti (senza tasse né costi di transazione) la politica dei dividendi non cambia il valore dell'impresa: l'investitore può ottenere lo stesso flusso vendendo azioni ('dividendo fai da te'). Elton e Gruber (Review of Economics and Statistics 1970) studiano il prezzo al giorno dello stacco e legano l'entità del calo al trattamento fiscale di dividendi e plusvalenze. Hartzmark e Solomon (Journal of Finance 2019) trovano che molti investitori, fondi compresi, si comportano come se dividendi e variazioni di prezzo fossero cose separate, senza considerare che il dividendo fa scendere il prezzo: per esempio reinvestono raramente i dividendi e ne cercano di più quando i tassi sono bassi. Il dividendo quindi non è un guadagno 'in più' rispetto al rendimento totale (dividendi più variazione di prezzo); può però convenire o no secondo le tasse e le preferenze di chi investe. Di Miller e Modigliani e di Elton e Gruber sono state viste solo le pagine bibliografiche; di Hartzmark e Solomon l'abstract.",
     "sources": [
+      {
+        "title": "Hartzmark e Solomon (2019), The Dividend Disconnect, Journal of Finance 74(5)",
+        "url": "https://econpapers.repec.org/article/blajfinan/v_3a74_3ay_3a2019_3ai_3a5_3ap_3a2153-2199.htm"
+      },
       {
         "title": "Miller e Modigliani (1961), Dividend Policy, Growth, and the Valuation of Shares, Journal of Business 34(4)",
         "url": "https://econpapers.repec.org/RePEc:ucp:jnlbus:v:34:y:1961:p:411"
@@ -232,8 +244,12 @@
     "type": "empirico",
     "verdict": "Dipende da cosa si misura: fra paesi è calata, dentro molti paesi è salita.",
     "evidence": "misto",
-    "summary": "Il World Inequality Report 2022 (World Inequality Lab) riporta che il 10% più ricco della popolazione mondiale riceve circa il 52% del reddito globale e la metà più povera circa l'8,5%. Il rapporto fra il reddito medio del 10% dei paesi più ricchi e quello del 50% dei paesi più poveri è sceso in vent'anni da circa 50 a poco meno di 40; all'interno dei paesi, il rapporto fra il top 10% e il 50% più povero degli individui è quasi raddoppiato (da 8,5 a 15). La disuguaglianza globale fra individui dipende quindi da due forze opposte: il recupero di paesi grandi come la Cina (che riduce il divario fra paesi) e l'aumento delle disuguaglianze interne in molti paesi. Le stime dell'indice di Gini globale (ad esempio di Milanovic) dipendono da dati e metodi diversi e non ho potuto verificarle direttamente: la scheda non cita cifre su quel punto. I dati sono nel World Inequality Database.",
+    "summary": "Il World Inequality Report 2026 (World Inequality Lab) riporta che il 10% più ricco della popolazione mondiale guadagna più di tutto il restante 90%, mentre la metà più povera riceve meno del 10% del reddito; per la ricchezza il 10% più ricco ne possiede tre quarti e la metà più povera il 2%. La quota di ricchezza dello 0,001% più ricco (meno di 60.000 persone) è salita da quasi il 4% nel 1995 a oltre il 6%. Per l'andamento, l'edizione 2022 dello stesso rapporto mostra due forze opposte: il rapporto fra il reddito medio del 10% dei paesi più ricchi e quello del 50% dei paesi più poveri è sceso in vent'anni da circa 50 a poco meno di 40, mentre all'interno dei paesi il rapporto fra il top 10% e il 50% più povero è quasi raddoppiato (da 8,5 a 15). Le stime dell'indice di Gini globale dipendono da dati e metodi diversi e la scheda non le cita. I dati sono nel World Inequality Database.",
     "sources": [
+      {
+        "title": "World Inequality Lab, World Inequality Report 2026, Executive Summary",
+        "url": "https://wir2026.wid.world/insight/executive-summary/"
+      },
       {
         "title": "World Inequality Lab, World Inequality Report 2022, Executive Summary",
         "url": "https://wir2022.wid.world/executive-summary/"
@@ -317,6 +333,10 @@
       {
         "title": "Égert (2013), The 90% Public Debt Threshold: The Rise and Fall of a Stylised Fact, CESifo WP 4242",
         "url": "https://www.ifo.de/en/cesifo/publications/2013/working-paper/90-public-debt-threshold-rise-and-fall-stylised-fact"
+      },
+      {
+        "title": "Herndon, Ash, Pollin (2013), working paper PERI 322, abstract",
+        "url": "https://econpapers.repec.org/paper/umaperiwp/wp322.htm"
       }
     ],
     "chart": ""
@@ -332,7 +352,7 @@
     "type": "empirico",
     "verdict": "Falso in media: le valutazioni ex post trovano riduzioni, spesso modeste e con prezzi bassi.",
     "evidence": "consenso",
-    "summary": "Döbbeling-Hildebrandt e coautori (Nature Communications 2024) hanno fatto una revisione sistematica con meta-analisi: 16.748 studi esaminati, 80 valutazioni ex post pertinenti, 483 stime di effetto su 21 schemi di prezzo del carbonio. Trovano riduzioni delle emissioni immediate e sostanziali in almeno 17 schemi, anche con prezzi bassi nella maggior parte dei casi; le riduzioni statisticamente significative vanno da circa il 5% al 21%, ovvero circa il 4%-15% dopo la correzione per bias di pubblicazione. Per l'EU ETS la Commissione europea indica emissioni dei settori coperti circa il 50% sotto i livelli del 2005 (dati 2024), con il settore elettrico come principale motore; attribuire il calo al solo prezzo del carbonio è però difficile (contano rinnovabili, prezzo del gas, crisi economiche, altre politiche). Limiti: molti schemi non sono valutati. Il sito di Nature blocca il caricamento automatico: le cifre della meta-analisi sono confermate dall'abstract e dal DOI come riportati dai risultati di ricerca, non lette sulla pagina.",
+    "summary": "Döbbeling-Hildebrandt e coautori (Nature Communications 2024) hanno fatto una revisione sistematica con meta-analisi: 80 valutazioni ex post pertinenti, 483 stime di effetto su 21 schemi di prezzo del carbonio. Trovano riduzioni delle emissioni immediate e sostanziali in almeno 17 schemi, anche con prezzi bassi nella maggior parte dei casi; le riduzioni statisticamente significative vanno da circa il 5% al 21%, ovvero circa il 4%-15% dopo la correzione per bias di pubblicazione. Per l'EU ETS la Commissione europea indica emissioni dei settori coperti circa il 50% sotto i livelli del 2005 (dati 2024), con il settore elettrico come principale motore; attribuire il calo al solo prezzo del carbonio è però difficile (contano rinnovabili, prezzo del gas, crisi economiche, altre politiche). Limiti: molti schemi non sono valutati. Della meta-analisi è stato letto l'abstract.",
     "sources": [
       {
         "title": "Döbbeling-Hildebrandt et al. (2024), Systematic review and meta-analysis of ex-post evaluations on the effectiveness of carbon pricing, Nature Communications 15, 4147",
@@ -341,6 +361,10 @@
       {
         "title": "Commissione europea, EU ETS: emissioni dei settori coperti circa -50% dal 2005 (4 aprile 2025)",
         "url": "https://climate.ec.europa.eu/news-your-voice/news/eu-emissions-trading-system-has-reduced-emissions-sectors-covered-50-2005-2025-04-04_sl"
+      },
+      {
+        "title": "Döbbeling-Hildebrandt et al. (2024), testo ad accesso libero su PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11099057/"
       }
     ],
     "chart": ""
@@ -356,8 +380,25 @@
     "type": "normativo",
     "verdict": "Nessun verdetto: è un giudizio di valore (formula di Proudhon, 1840), non verificabile con i dati.",
     "evidence": "non empirico",
-    "summary": "L'affermazione dipende da una teoria di che cosa renda legittimo possedere qualcosa: con i dati non si può dire che sia vera o falsa. Si possono discutere fatti empirici collegati, per esempio come i diritti di proprietà si leghino a investimenti e crescita, tema su cui la letteratura è dibattuta; questa scheda non lo riassume per non citare fonti non verificate.",
-    "sources": [],
+    "summary": "L'affermazione dipende da una teoria di che cosa renda legittimo possedere qualcosa: con i dati non si può dire che sia vera o falsa. Alcuni fatti che entrano nella discussione: (1) in un quartiere povero di Buenos Aires, dove per le vicende di una causa solo alcuni occupanti hanno ricevuto il titolo di proprietà, chi l'ha avuto ha investito di più nella casa e nell'istruzione dei figli, ma questi effetti non sono passati da un migliore accesso al credito (Galiani e Schargrodsky, 2010). Una rassegna sistematica di 20 studi quantitativi e nove qualitativi trova che il riconoscimento dei diritti sulla terra aumenta produttività e reddito, con differenze marcate fra regioni, e che gli studi qualitativi segnalano anche effetti negativi (Lawry e coautori, 2017). (2) Usando differenze storiche fra ex colonie, Acemoglu e Johnson trovano che le istituzioni che proteggono la proprietà dall'esproprio da parte di governo ed élite hanno un effetto forte su crescita e investimenti di lungo periodo. (3) La proprietà privata e quella dello Stato non sono le uniche possibilità: Elinor Ostrom, premiata dal Nobel per l'economia nel 2009, ha mostrato che comunità locali possono darsi regole per gestire in modo sostenibile pascoli, acque di pesca e foreste in comune. Di Galiani e Schargrodsky, di Lawry e coautori e di Acemoglu e Johnson è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Galiani e Schargrodsky (2010), Property rights for the poor: Effects of land titling, Journal of Public Economics 94",
+        "url": "https://econpapers.repec.org/article/eeepubeco/v_3a94_3ay_3a2010_3ai_3a9-10_3ap_3a700-729.htm"
+      },
+      {
+        "title": "Lawry et al. (2017), The impact of land property rights interventions on investment and agricultural productivity in developing countries: a systematic review, Journal of Development Effectiveness 9(1)",
+        "url": "https://econpapers.repec.org/article/tafjdevef/v_3a9_3ay_3a2017_3ai_3a1_3ap_3a61-81.htm"
+      },
+      {
+        "title": "Acemoglu e Johnson (2003), Unbundling Institutions, NBER Working Paper 9934",
+        "url": "https://www.nber.org/papers/w9934"
+      },
+      {
+        "title": "NobelPrize.org, Elinor Ostrom: Facts (premio 2009)",
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/"
+      }
+    ],
     "chart": ""
   },
   {
@@ -744,6 +785,232 @@
       {
         "title": "Kleven, Landais, Muñoz, Stantcheva (2020), Taxation and Migration: Evidence and Policy Implications, Journal of Economic Perspectives 34(2)",
         "url": "https://www.aeaweb.org/articles?id=10.1257/jep.34.2.119"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "sindacati-disuguaglianza",
+    "claim": "I sindacati riducono la disuguaglianza",
+    "sides": [
+      "sinistra"
+    ],
+    "topic": "Lavoro",
+    "type": "empirico",
+    "verdict": "In gran parte vero nei dati studiati: dove i sindacati pesano di più i redditi sono meno concentrati, anche se le stime causali non sono definitive.",
+    "evidence": "misto",
+    "summary": "Farber, Herbst, Kuziemko e Naidu (NBER, 2018) usano sondaggi dal 1936 (circa 980.000 risposte): negli USA la disuguaglianza si è mossa in direzione opposta al peso dei sindacati per cento anni, il premio salariale per le famiglie con un iscritto resta fra circa il 10% e il 20% e, con diversi metodi, i sindacati risultano ridurre la disuguaglianza, spiegando una parte significativa del suo calo fra metà anni Trenta e fine anni Quaranta. Uno studio del FMI sulle economie avanzate (2015) associa il calo della sindacalizzazione all'aumento della quota di reddito dei più ricchi e a meno redistribuzione, ma segnala anche che sindacati poco rappresentativi possono accompagnarsi a più disuguaglianza. Limiti: associazioni e strategie causali su contesti specifici; effetti su occupazione e crescita non sono valutati qui. Di entrambi gli studi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Farber, Herbst, Kuziemko, Naidu (2018), Unions and Inequality over the Twentieth Century, NBER Working Paper 24587",
+        "url": "https://www.nber.org/papers/w24587"
+      },
+      {
+        "title": "Jaumotte e Osorio Buitron (2015), Inequality and Labor Market Institutions, IMF Staff Discussion Note 15/14",
+        "url": "https://econpapers.repec.org/paper/imfimfsdn/2015_2f014.htm"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "capitalismo-crisi-ricorrenti",
+    "claim": "Il capitalismo produce crisi finanziarie ricorrenti",
+    "sides": [
+      "sinistra",
+      "critico del mercato"
+    ],
+    "topic": "Crisi finanziarie",
+    "type": "empirico",
+    "verdict": "Vero che nelle economie di mercato le crisi bancarie si ripetono, spesso dopo boom del credito; i dati non dicono se un altro sistema farebbe meglio.",
+    "evidence": "misto",
+    "summary": "Schularick e Taylor (NBER 2009) studiano 14 paesi dal 1870 al 2008: la crescita del credito è un forte predittore delle crisi finanziarie, che gli autori descrivono come 'boom del credito finiti male', e anche con risposte di politica monetaria più aggressive dopo il 1945 il costo in produzione è rimasto alto. Reinhart e Rogoff (NBER 2008) trovano che la frequenza storica delle crisi bancarie è simile nei paesi ricchi e in quelli a reddito medio o basso, e che le crisi sistemiche sono di solito precedute da bolle dei prezzi delle attività, forti afflussi di capitale e boom del credito. Limiti: i dati riguardano economie con banche e mercati del credito, quindi non permettono un confronto con sistemi diversi; la frequenza cambia molto fra epoche e regole. Di entrambi gli studi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Schularick e Taylor (2009), Credit Booms Gone Bust, NBER Working Paper 15512 (poi American Economic Review 2012)",
+        "url": "https://www.nber.org/papers/w15512"
+      },
+      {
+        "title": "Reinhart e Rogoff (2008), Banking Crises: An Equal Opportunity Menace, NBER Working Paper 14587",
+        "url": "https://www.nber.org/papers/w14587"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "concorrenza-innovazione",
+    "claim": "Più concorrenza porta più innovazione",
+    "sides": [
+      "liberista",
+      "pro-mercato"
+    ],
+    "topic": "Mercati",
+    "type": "empirico",
+    "verdict": "In parte: dipende da quanta concorrenza c'è già e da quanto le imprese sono vicine fra loro.",
+    "evidence": "misto",
+    "summary": "Aghion, Bloom, Blundell, Griffith e Howitt (NBER 2002) trovano sui brevetti delle imprese britanniche una relazione a U rovesciata: la concorrenza aumenta l'innovazione fino a un certo punto, poi la riduce, perché può spingere a innovare chi è testa a testa e scoraggiare chi è indietro. Hashmi (Review of Economics and Statistics 2013) rifà l'analisi sulle imprese manifatturiere quotate USA e trova invece una relazione leggermente negativa; la spiega con il fatto che le industrie britanniche sono più 'testa a testa' di quelle americane. Limiti: brevetti e margini sono misure imperfette di innovazione e concorrenza. Di entrambi gli studi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Aghion et al. (2002), Competition and Innovation: An Inverted U Relationship, NBER Working Paper 9269 (poi QJE 2005)",
+        "url": "https://www.nber.org/papers/w9269"
+      },
+      {
+        "title": "Hashmi (2013), Competition and Innovation: The Inverted-U Relationship Revisited, Review of Economics and Statistics 95(5)",
+        "url": "https://econpapers.repec.org/article/tprrestat/v_3a95_3ay_3a2013_3ai_3a5_3ap_3a1653-1668.htm"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "libero-scambio-poveri",
+    "claim": "Il commercio internazionale avvantaggia soprattutto i più poveri",
+    "sides": [
+      "liberista",
+      "pro-mercato"
+    ],
+    "topic": "Globalizzazione",
+    "type": "empirico",
+    "verdict": "Vero per i prezzi al consumo secondo le stime disponibili; il beneficio non compensa necessariamente chi perde il lavoro per le importazioni.",
+    "evidence": "misto",
+    "summary": "Fajgelbaum e Khandelwal (NBER 2014) stimano come il commercio cambi i prezzi dei diversi panieri di consumo: in genere favorisce i più poveri, che spendono di più nei settori esposti agli scambi. Riguarda il lato dei consumi. Sul lato del lavoro, Autor, Dorn e Hanson (American Economic Review 2013) stimano che la concorrenza delle importazioni cinesi spieghi circa un quarto del calo dell'occupazione manifatturiera USA fra 1990 e 2007, concentrato in alcune zone. Il saldo per una singola famiglia dipende da che cosa consuma e da dove lavora. Il primo è un risultato di modello; ne è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Fajgelbaum e Khandelwal (2014), Measuring the Unequal Gains from Trade, NBER Working Paper 20331 (poi QJE 2016)",
+        "url": "https://www.nber.org/papers/w20331"
+      },
+      {
+        "title": "Autor, Dorn, Hanson (2013), The China Syndrome, American Economic Review 103(6)",
+        "url": "https://econpapers.repec.org/RePEc:aea:aecrev:v:103:y:2013:i:6:p:2121-68"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "debito-pubblico-famiglia",
+    "claim": "Il debito pubblico è come il debito di una famiglia: va ripagato tutto",
+    "sides": [
+      "popolare"
+    ],
+    "topic": "Debito pubblico",
+    "type": "empirico",
+    "verdict": "Fuorviante: uno Stato può rinnovare il debito senza azzerarlo, ma il debito può avere comunque costi.",
+    "evidence": "misto",
+    "summary": "A differenza di una famiglia, uno Stato non ha una data entro cui deve aver restituito tutto: emette nuovi titoli per rimborsare quelli in scadenza, e conta il rapporto fra debito e PIL. Blanchard (discorso da presidente dell'American Economic Association, 2019) mostra che quando il tasso sui titoli sicuri resta sotto il tasso di crescita rinnovare il debito senza aumentare le tasse in seguito può essere possibile, e osserva che per gli USA questa situazione è stata storicamente la norma più che l'eccezione. Aggiunge che anche senza costi di bilancio il debito riduce l'accumulazione di capitale e può quindi avere costi per il benessere. Limiti: il ragionamento dipende dal rapporto fra tassi e crescita, che può cambiare, e riguarda soprattutto gli USA; un paese che non controlla la propria moneta o perde la fiducia dei creditori è in una situazione diversa. È stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Blanchard (2019), Public Debt and Low Interest Rates, NBER Working Paper 25621 (poi American Economic Review)",
+        "url": "https://www.nber.org/papers/w25621"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "hedge-fund-battono-mercato",
+    "claim": "Gli hedge fund battono il mercato",
+    "sides": [
+      "popolare"
+    ],
+    "topic": "Finanza personale",
+    "type": "empirico",
+    "verdict": "Non come regola: per chi ci investe i rendimenti sono stati spesso inferiori a quelli dichiarati dai fondi, e gli studi non concordano su quanto valore aggiungano.",
+    "evidence": "misto",
+    "summary": "Dichev e Yu (Journal of Financial Economics 2011) calcolano il rendimento effettivo degli investitori, che dipende anche da quando mettono e tolgono soldi: fino a fine 2008 risulta fra 3 e 7 punti l'anno sotto quello del semplice 'compra e tieni' dei fondi, inferiore a quello dell'indice S&P 500 e di poco sopra il tasso privo di rischio. Ibbotson, Chen e Zhu (Financial Analysts Journal 2011), su circa 8.400 fondi fra 1995 e 2009, trovano invece un valore aggiunto (alfa) positivo, circa 3 punti su un rendimento stimato prima delle commissioni di 11,13, con commissioni di 3,43 punti; segnalano anche che correggere le distorsioni dei dati (fondi spariti, storie inserite a posteriori) abbassa molto il rendimento, da 14,88% a 7,70% nel campione a pesi uguali. Limiti: dati vecchi, e i database sugli hedge fund sono volontari. Di entrambi gli studi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Dichev e Yu (2011), Higher risk, lower returns: What hedge fund investors really earn, Journal of Financial Economics 100(2)",
+        "url": "https://econpapers.repec.org/article/eeejfinec/v_3a100_3ay_3a2011_3ai_3a2_3ap_3a248-263.htm"
+      },
+      {
+        "title": "Ibbotson, Chen, Zhu (2011), The ABCs of Hedge Funds: Alphas, Betas, and Costs, Financial Analysts Journal 67(1)",
+        "url": "https://econpapers.repec.org/article/tafufajxx/v_3a67_3ay_3a2011_3ai_3a1_3ap_3a15-25.htm"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "obbligazioni-liquidita-sicure",
+    "claim": "Liquidità e titoli di Stato sono investimenti sicuri",
+    "sides": [
+      "popolare"
+    ],
+    "topic": "Finanza personale",
+    "type": "empirico",
+    "verdict": "Fuorviante: nel breve oscillano poco, ma al netto dell'inflazione hanno reso poco e in certi periodi hanno perso molto.",
+    "evidence": "misto",
+    "summary": "Jordà, Knoll, Kuvshinov, Schularick e Taylor (working paper 2017, poi Quarterly Journal of Economics) raccolgono i rendimenti totali di azioni, case, obbligazioni e titoli a breve in 16 paesi avanzati dal 1870 al 2015. Il rendimento reale delle attività 'sicure' è stato in media basso, fra 1% e 3% nella maggior parte dei paesi e dei periodi di pace, e molto variabile nel lungo periodo, a volte più di quello delle attività rischiose; durante le guerre mondiali e la crisi inflazionistica degli anni Settanta è stato ben sotto zero. 'Sicuro' quindi vale per l'oscillazione a breve, non per il potere d'acquisto. Questo non vuol dire che non servano: la scelta dipende da quando si avrà bisogno dei soldi.",
+    "sources": [
+      {
+        "title": "Jordà, Knoll, Kuvshinov, Schularick, Taylor (2017), The Rate of Return on Everything, 1870-2015, FRBSF Working Paper 2017-25",
+        "url": "https://www.frbsf.org/wp-content/uploads/wp2017-25.pdf"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "austerita-danneggia-economia",
+    "claim": "L'austerità nelle crisi fa crollare l'economia",
+    "sides": [
+      "sinistra"
+    ],
+    "topic": "Debito pubblico",
+    "type": "empirico",
+    "verdict": "In parte: dopo il 2008 i consolidamenti di bilancio sono stati associati a una crescita più bassa del previsto, ma l'effetto dipende dal momento e da che cosa si taglia o si tassa.",
+    "evidence": "misto",
+    "summary": "Blanchard e Leigh (FMI, NBER 2013) trovano che nelle economie avanzate, durante la crisi, i paesi con consolidamenti di bilancio programmati più forti hanno avuto una crescita inferiore alle previsioni, soprattutto all'inizio: secondo gli autori, chi faceva le previsioni aveva sottostimato i moltiplicatori fiscali. La relazione è più debole negli anni successivi. Alesina, Barbiero, Favero, Giavazzi e Paradisi (NBER 2017), su oltre 3.500 misure in 16 paesi OCSE, trovano che conta la composizione: i tagli di spesa e di trasferimenti fanno molto meno danni degli aumenti di tasse. Nessuno dei due studi dice che il consolidamento non abbia costi in ogni caso, né che li abbia sempre uguali. Di entrambi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Blanchard e Leigh (2013), Growth Forecast Errors and Fiscal Multipliers, NBER Working Paper 18779",
+        "url": "https://www.nber.org/papers/w18779"
+      },
+      {
+        "title": "Alesina, Barbiero, Favero, Giavazzi, Paradisi (2017), The Effects of Fiscal Consolidations: Theory and Evidence, NBER Working Paper 23385",
+        "url": "https://www.nber.org/papers/w23385"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "miliardari-meno-tasse",
+    "claim": "I miliardari pagano meno tasse delle persone comuni",
+    "sides": [
+      "sinistra",
+      "critico del mercato"
+    ],
+    "topic": "Tasse",
+    "type": "empirico",
+    "verdict": "Vero negli USA per i circa 400 più ricchi, secondo una stima del 2025; il risultato dipende da come si misura il reddito.",
+    "evidence": "misto",
+    "summary": "Balkir, Saez, Yagan e Zucman (NBER 2025) collegano l'elenco Forbes 400 alle dichiarazioni fiscali: nel 2018-2020 i circa 400 più ricchi (lo 0,0002% delle famiglie) hanno pagato in media il 24% del loro reddito economico, contro il 30% della popolazione nel complesso e il 45% di chi ha i redditi da lavoro più alti. Per i 400 l'aliquota era del 30% nel 2010-2017, quindi il dato del 2018-2020 non vale per tutto il periodo. Secondo gli autori dipende soprattutto dal poco reddito imponibile: le società che possiedono distribuiscono pochi dividendi. Sull'insieme dei redditi alti il dibattito è aperto: Auten e Splinter (Journal of Political Economy 2024) trovano quote dei più ricchi più basse e cresciute meno di quanto stimano altri studi, e un sistema che redistribuisce di più; non studiano però gli stessi 400. Limiti: dati USA; di entrambe le ricerche è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Balkir, Saez, Yagan, Zucman (2025), How Much Tax Do US Billionaires Pay?, NBER Working Paper 34170",
+        "url": "https://www.nber.org/papers/w34170"
+      },
+      {
+        "title": "Auten e Splinter (2024), Income Inequality in the United States: Using Tax Data to Measure Long-Term Trends, Journal of Political Economy 132(7)",
+        "url": "https://www.davidsplinter.com/AutenSplinter-Tax_Data_and_Inequality.pdf"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "sanita-usa-spesa-risultati",
+    "claim": "Gli Stati Uniti spendono più di tutti in sanità ma vivono meno",
+    "sides": [
+      "sinistra"
+    ],
+    "topic": "Sanità",
+    "type": "empirico",
+    "verdict": "Vero nel confronto con altri paesi ricchi; l'aspettativa di vita però non dipende solo dalla sanità.",
+    "evidence": "consenso",
+    "summary": "Papanicolas, Woskie e Jha (JAMA 2018) confrontano gli USA con altri 10 paesi ad alto reddito, soprattutto su dati 2013-2016: nel 2016 gli USA spendevano il 17,8% del PIL in sanità (gli altri fra 9,6% e 12,4%), avevano il 90% di popolazione assicurata (gli altri 99-100%), l'aspettativa di vita più bassa (78,8 anni contro 80,7-83,9) e la mortalità infantile più alta. Sull'aspettativa di vita pesano però anche fattori fuori dalla sanità: per esempio il 70,1% degli adulti USA era sovrappeso o obeso, mentre i fumatori erano meno che quasi ovunque. Il confronto non basta quindi a dire quanto del divario si debba al sistema sanitario. I numeri sono del 2016. È stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Papanicolas, Woskie, Jha (2018), Health Care Spending in the United States and Other High-Income Countries, JAMA 319(10)",
+        "url": "https://doi.org/10.1001/jama.2018.1150"
+      },
+      {
+        "title": "Our World in Data, Life expectancy vs. health spending",
+        "url": "https://ourworldindata.org/grapher/life-expectancy-vs-health-expenditure"
       }
     ],
     "chart": ""

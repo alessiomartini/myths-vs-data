@@ -12,9 +12,12 @@
 - [x] Seconda tornata: 10 affermazioni (15 totali)
 - [x] Terza tornata: 15 affermazioni (30 totali), 7 sinistra/critico, 7 destra/mercato, 1 popolare
 - [x] Leggere le 15 nuove schede prima del merge (Alessio)
-- [ ] Totale ancora sbilanciato (15 destra/mercato, 11 sinistra/critico, 4 popolare): alla prossima tornata più tesi di sinistra o popolari, e anche tesi di destra/mercato che reggono (nella terza tornata nessuna va oltre «in parte», mentre due di sinistra risultano vere o quasi)
-- [ ] Aggiungere a `proprieta-furto` i fatti empirici sottostanti (unica normativa senza)
-- [ ] Per ogni affermazione normativa: elenco dei fatti empirici sottostanti
+- [x] Quarta tornata: 10 affermazioni (40 totali): 17 destra/mercato, 16 sinistra/critico, 7 popolari
+- [ ] Cercare altre tesi di destra/mercato che reggono (es. prezzi di mercato contro pianificazione, libertà economica e politica): nella quarta tornata le due provate reggono solo in parte
+- [ ] Leggere le schede nuove e quelle modificate prima del merge della PR #6 (Alessio)
+- [x] Fatti empirici aggiunti a `proprieta-furto`
+- [x] Schede vecchie con fonti deboli o dati superati: aggiornate (SPIVA 2025, aiuti 2025, WIR 2026, affitto e dividendi con fonti lette)
+- [x] Per ogni affermazione normativa: elenco dei fatti empirici sottostanti
 - [ ] Aggiungere un dato primario (grafico proprio) dove OWID non basta (SPIVA, TIC, WID)
 - [ ] Fisica e matematica (fase successiva)
 
@@ -31,9 +34,10 @@
 - **Dump AI scartati come fonti**: i file in `sources/raw-ai-dumps/` hanno citazioni senza URL e alcune "realtà" di parte; usati solo come lista di affermazioni.
 - **Widget Feedback**: copia identica di `site-notes/widget/notes-widget.js` (non modificarla qui).
 - Fonti della terza tornata lette come abstract o comunicato: NBER, AEA ed econpapers, Anarkulova (Cambridge), Vogel e Hickel (LSE), ILO (comunicato, non il rapporto), Trinity 1998 (tramite Pfau 2015). Testo completo aperto, letti solo i passaggi citati: Marie e Pinotti (copia su archive.org), Haberl, Young (copia su un sito di Berkeley).
-- Limite: SPIVA e CBO bloccano il fetch automatico (403); per SPIVA le cifre precise non sono state ricontrollate sul PDF, quindi la scheda cita solo la conclusione qualitativa.
+- Limite: spglobal e CBO bloccano il fetch automatico (403); le cifre SPIVA 2025 sono state lette in una copia del PDF, il link nella scheda è quello ufficiale.
 
 ## Log
+- 2026-12-25: aggiornate 8 schede online e aggiunte 10 (40 totali) sul branch `claude/claims-batch-4`, PR #6 in attesa di lettura
 - 2026-12-24: terza tornata, 15 affermazioni (30 totali) lette da Alessio e unite a `main` (PR #5); `claims.json` ora caricato con `?v=`
 - 2026-12-24: pulsante chiaro/scuro (`theme.js` di site-notes, all'inizio segue il sistema); widget note 2.1: sulla pagina resta solo il pulsante Feedback, i link al sito personale stanno nel pannello
 - 2026-11-06: etichette di schieramento multiple (campo `sides`, aggiunte sinistra/destra/liberista); aggiunte 10 affermazioni (affitto, dividendi, rent control, dazi, disuguaglianza, immigrazione, divario di genere, debito 90%, carbon pricing, proprieta' come furto): 15 totali. Fonti non lette per intero: Nature (redirect), JSTOR/Nobel (403), Beracha-Johnson e Miller-Modigliani solo pagina bibliografica; nessun grafico OWID adatto trovato.
