@@ -792,5 +792,163 @@
       }
     ],
     "chart": ""
+  },
+  {
+    "id": "sindacati-disuguaglianza",
+    "claim": "I sindacati riducono la disuguaglianza",
+    "sides": [
+      "sinistra"
+    ],
+    "topic": "Lavoro",
+    "type": "empirico",
+    "verdict": "In gran parte vero nei dati studiati: dove i sindacati pesano di più i redditi sono meno concentrati, anche se le stime causali non sono definitive.",
+    "evidence": "misto",
+    "summary": "Farber, Herbst, Kuziemko e Naidu (NBER, 2018) usano sondaggi dal 1936 (circa 980.000 risposte): negli USA la disuguaglianza si è mossa in direzione opposta al peso dei sindacati per cento anni, il premio salariale per le famiglie con un iscritto resta fra circa il 10% e il 20% e, con diversi metodi, i sindacati risultano ridurre la disuguaglianza, spiegando una parte significativa del suo calo fra metà anni Trenta e fine anni Quaranta. Uno studio del FMI sulle economie avanzate (2015) associa il calo della sindacalizzazione all'aumento della quota di reddito dei più ricchi e a meno redistribuzione, ma segnala anche che sindacati poco rappresentativi possono accompagnarsi a più disuguaglianza. Limiti: associazioni e strategie causali su contesti specifici; effetti su occupazione e crescita non sono valutati qui. Di entrambi gli studi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Farber, Herbst, Kuziemko, Naidu (2018), Unions and Inequality over the Twentieth Century, NBER Working Paper 24587",
+        "url": "https://www.nber.org/papers/w24587"
+      },
+      {
+        "title": "Jaumotte e Osorio Buitron (2015), Inequality and Labor Market Institutions, IMF Staff Discussion Note 15/14",
+        "url": "https://econpapers.repec.org/paper/imfimfsdn/2015_2f014.htm"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "capitalismo-crisi-ricorrenti",
+    "claim": "Il capitalismo produce crisi finanziarie ricorrenti",
+    "sides": [
+      "sinistra",
+      "critico del mercato"
+    ],
+    "topic": "Crisi finanziarie",
+    "type": "empirico",
+    "verdict": "Vero che nelle economie di mercato le crisi bancarie si ripetono, spesso dopo boom del credito; i dati non dicono se un altro sistema farebbe meglio.",
+    "evidence": "consenso",
+    "summary": "Schularick e Taylor (NBER 2009) studiano 14 paesi dal 1870 al 2008: la crescita del credito è un forte predittore delle crisi finanziarie, che gli autori descrivono come 'boom del credito finiti male', e anche con risposte di politica monetaria più aggressive dopo il 1945 il costo in produzione è rimasto alto. Reinhart e Rogoff (NBER 2008) trovano che la frequenza storica delle crisi bancarie è simile nei paesi ricchi e in quelli a reddito medio o basso, e che le crisi sistemiche sono di solito precedute da bolle dei prezzi delle attività, forti afflussi di capitale e boom del credito. Limiti: i dati riguardano economie con banche e mercati del credito, quindi non permettono un confronto con sistemi diversi; la frequenza cambia molto fra epoche e regole. Di entrambi gli studi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Schularick e Taylor (2009), Credit Booms Gone Bust, NBER Working Paper 15512 (poi American Economic Review 2012)",
+        "url": "https://www.nber.org/papers/w15512"
+      },
+      {
+        "title": "Reinhart e Rogoff (2008), Banking Crises: An Equal Opportunity Menace, NBER Working Paper 14587",
+        "url": "https://www.nber.org/papers/w14587"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "concorrenza-innovazione",
+    "claim": "Più concorrenza porta più innovazione",
+    "sides": [
+      "liberista",
+      "pro-mercato"
+    ],
+    "topic": "Mercati",
+    "type": "empirico",
+    "verdict": "In parte: dipende da quanta concorrenza c'è già e da quanto le imprese sono vicine fra loro.",
+    "evidence": "misto",
+    "summary": "Aghion, Bloom, Blundell, Griffith e Howitt (NBER 2002) trovano sui brevetti delle imprese britanniche una relazione a U rovesciata: la concorrenza aumenta l'innovazione fino a un certo punto, poi la riduce, perché può spingere a innovare chi è testa a testa e scoraggiare chi è indietro. Hashmi (Review of Economics and Statistics 2013) rifà l'analisi sulle imprese manifatturiere quotate USA e trova invece una relazione leggermente negativa; la spiega con il fatto che le industrie britanniche sono più 'testa a testa' di quelle americane. Limiti: brevetti e margini sono misure imperfette di innovazione e concorrenza. Di entrambi gli studi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Aghion et al. (2002), Competition and Innovation: An Inverted U Relationship, NBER Working Paper 9269 (poi QJE 2005)",
+        "url": "https://www.nber.org/papers/w9269"
+      },
+      {
+        "title": "Hashmi (2013), Competition and Innovation: The Inverted-U Relationship Revisited, Review of Economics and Statistics 95(5)",
+        "url": "https://econpapers.repec.org/article/tprrestat/v_3a95_3ay_3a2013_3ai_3a5_3ap_3a1653-1668.htm"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "libero-scambio-poveri",
+    "claim": "Il commercio internazionale avvantaggia soprattutto i più poveri",
+    "sides": [
+      "liberista",
+      "pro-mercato"
+    ],
+    "topic": "Globalizzazione",
+    "type": "empirico",
+    "verdict": "Vero per i prezzi al consumo secondo le stime disponibili; chi perde il lavoro per le importazioni può però perdere molto di più.",
+    "evidence": "misto",
+    "summary": "Fajgelbaum e Khandelwal (NBER 2014) stimano come il commercio cambi i prezzi dei diversi panieri di consumo: in genere favorisce i più poveri, che spendono di più nei settori esposti agli scambi. Riguarda il lato dei consumi. Sul lato del lavoro, Autor, Dorn e Hanson (American Economic Review 2013) stimano che la concorrenza delle importazioni cinesi spieghi circa un quarto del calo dell'occupazione manifatturiera USA fra 1990 e 2007, concentrato in alcune zone. Il saldo per una singola famiglia dipende da che cosa consuma e da dove lavora. Il primo è un risultato di modello; ne è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Fajgelbaum e Khandelwal (2014), Measuring the Unequal Gains from Trade, NBER Working Paper 20331 (poi QJE 2016)",
+        "url": "https://www.nber.org/papers/w20331"
+      },
+      {
+        "title": "Autor, Dorn, Hanson (2013), The China Syndrome, American Economic Review 103(6)",
+        "url": "https://econpapers.repec.org/RePEc:aea:aecrev:v:103:y:2013:i:6:p:2121-68"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "debito-pubblico-famiglia",
+    "claim": "Il debito pubblico è come il debito di una famiglia: va ripagato tutto",
+    "sides": [
+      "popolare",
+      "liberista",
+      "destra"
+    ],
+    "topic": "Debito pubblico",
+    "type": "empirico",
+    "verdict": "Fuorviante: uno Stato può rinnovare il debito senza azzerarlo, ma il debito può avere comunque costi.",
+    "evidence": "misto",
+    "summary": "A differenza di una famiglia, uno Stato non ha una data entro cui deve aver restituito tutto: emette nuovi titoli per rimborsare quelli in scadenza, e conta il rapporto fra debito e PIL. Blanchard (discorso da presidente dell'American Economic Association, 2019) mostra che quando il tasso sui titoli sicuri resta sotto il tasso di crescita si può rinnovare il debito senza aumentare le tasse in seguito, e osserva che per gli USA questa situazione è stata storicamente la norma più che l'eccezione. Aggiunge che anche senza costi di bilancio il debito riduce l'accumulazione di capitale e può quindi avere costi per il benessere. Limiti: il ragionamento dipende dal rapporto fra tassi e crescita, che può cambiare, e riguarda soprattutto gli USA; un paese che non controlla la propria moneta o perde la fiducia dei creditori è in una situazione diversa. È stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Blanchard (2019), Public Debt and Low Interest Rates, NBER Working Paper 25621 (poi American Economic Review)",
+        "url": "https://www.nber.org/papers/w25621"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "hedge-fund-battono-mercato",
+    "claim": "Gli hedge fund battono il mercato",
+    "sides": [
+      "popolare"
+    ],
+    "topic": "Finanza personale",
+    "type": "empirico",
+    "verdict": "Non come regola: per chi ci investe i rendimenti sono stati spesso inferiori a quelli dichiarati dai fondi, e gli studi non concordano su quanto valore aggiungano.",
+    "evidence": "misto",
+    "summary": "Dichev e Yu (Journal of Financial Economics 2011) calcolano il rendimento effettivo degli investitori, che dipende anche da quando mettono e tolgono soldi: fino a fine 2008 risulta fra 3 e 7 punti l'anno sotto quello del semplice 'compra e tieni' dei fondi, inferiore a quello dell'indice S&P 500 e di poco sopra il tasso privo di rischio. Ibbotson, Chen e Zhu (Financial Analysts Journal 2011), su circa 8.400 fondi fra 1995 e 2009, trovano invece un valore aggiunto (alfa) positivo, circa 3 punti su un rendimento stimato prima delle commissioni di 11,13, con commissioni di 3,43 punti; segnalano anche che correggere le distorsioni dei dati (fondi spariti, storie inserite a posteriori) abbassa molto il rendimento, da 14,88% a 7,70% nel campione a pesi uguali. Limiti: dati vecchi, e i database sugli hedge fund sono volontari. Di entrambi gli studi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Dichev e Yu (2011), Higher risk, lower returns: What hedge fund investors really earn, Journal of Financial Economics 100(2)",
+        "url": "https://econpapers.repec.org/article/eeejfinec/v_3a100_3ay_3a2011_3ai_3a2_3ap_3a248-263.htm"
+      },
+      {
+        "title": "Ibbotson, Chen, Zhu (2011), The ABCs of Hedge Funds: Alphas, Betas, and Costs, Financial Analysts Journal 67(1)",
+        "url": "https://econpapers.repec.org/article/tafufajxx/v_3a67_3ay_3a2011_3ai_3a1_3ap_3a15-25.htm"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "obbligazioni-liquidita-sicure",
+    "claim": "Liquidità e titoli di Stato sono investimenti sicuri",
+    "sides": [
+      "popolare"
+    ],
+    "topic": "Finanza personale",
+    "type": "empirico",
+    "verdict": "Fuorviante: nel breve oscillano poco, ma al netto dell'inflazione hanno reso poco e in certi periodi hanno perso molto.",
+    "evidence": "consenso",
+    "summary": "Jordà, Knoll, Kuvshinov, Schularick e Taylor (working paper 2017, poi Quarterly Journal of Economics) raccolgono i rendimenti totali di azioni, case, obbligazioni e titoli a breve in 16 paesi avanzati dal 1870 al 2015. Il rendimento reale delle attività 'sicure' è stato in media basso, fra 1% e 3% nella maggior parte dei paesi e dei periodi di pace, e molto variabile nel lungo periodo, a volte più di quello delle attività rischiose; durante le guerre mondiali e la crisi inflazionistica degli anni Settanta è stato ben sotto zero. 'Sicuro' quindi vale per l'oscillazione a breve, non per il potere d'acquisto. Questo non vuol dire che non servano: la scelta dipende da quando si avrà bisogno dei soldi.",
+    "sources": [
+      {
+        "title": "Jordà, Knoll, Kuvshinov, Schularick, Taylor (2017), The Rate of Return on Everything, 1870-2015, FRBSF Working Paper 2017-25",
+        "url": "https://www.frbsf.org/wp-content/uploads/wp2017-25.pdf"
+      }
+    ],
+    "chart": ""
   }
 ]
