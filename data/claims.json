@@ -1006,7 +1006,7 @@
     "type": "empirico",
     "verdict": "Vero nel confronto con altri paesi ricchi; l'aspettativa di vita però non dipende solo dalla sanità.",
     "evidence": "consenso",
-    "summary": "Papanicolas, Woskie e Jha (JAMA 2018) confrontano gli USA con altri 10 paesi ad alto reddito, soprattutto su dati 2013-2016: nel 2016 gli USA spendevano il 17,8% del PIL in sanità (gli altri fra 9,6% e 12,4%), avevano il 90% di popolazione assicurata (gli altri 99-100%), l'aspettativa di vita più bassa (78,8 anni contro 80,7-83,9) e la mortalità infantile più alta. Sull'aspettativa di vita pesano però anche fattori fuori dalla sanità: per esempio il 70,1% degli adulti USA era sovrappeso o obeso, mentre i fumatori erano meno che quasi ovunque. Il confronto non basta quindi a dire quanto del divario si debba al sistema sanitario. I numeri sono del 2016; il grafico mostra l'andamento. È stato letto solo l'abstract.",
+    "summary": "Papanicolas, Woskie e Jha (JAMA 2018) confrontano gli USA con altri 10 paesi ad alto reddito, soprattutto su dati 2013-2016: nel 2016 gli USA spendevano il 17,8% del PIL in sanità (gli altri fra 9,6% e 12,4%), avevano il 90% di popolazione assicurata (gli altri 99-100%), l'aspettativa di vita più bassa (78,8 anni contro 80,7-83,9) e la mortalità infantile più alta. Sull'aspettativa di vita pesano però anche fattori fuori dalla sanità: per esempio il 70,1% degli adulti USA era sovrappeso o obeso, mentre i fumatori erano meno che quasi ovunque. Il confronto non basta quindi a dire quanto del divario si debba al sistema sanitario. I numeri sono del 2016. È stato letto solo l'abstract.",
     "sources": [
       {
         "title": "Papanicolas, Woskie, Jha (2018), Health Care Spending in the United States and Other High-Income Countries, JAMA 319(10)",
@@ -1017,6 +1017,6 @@
         "url": "https://ourworldindata.org/grapher/life-expectancy-vs-health-expenditure"
       }
     ],
-    "chart": "https://ourworldindata.org/grapher/life-expectancy-vs-health-expenditure"
+    "chart": ""
   }
 ]
