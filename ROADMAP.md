@@ -11,7 +11,7 @@
 ## Contenuti
 - [x] Seconda tornata: 10 affermazioni (15 totali)
 - [x] Terza tornata: 15 affermazioni (30 totali), 7 sinistra/critico, 7 destra/mercato, 1 popolare
-- [ ] Leggere le 15 nuove schede prima del merge (Alessio)
+- [x] Leggere le 15 nuove schede prima del merge (Alessio)
 - [ ] Totale ancora sbilanciato (15 destra/mercato, 11 sinistra/critico, 4 popolare): alla prossima tornata più tesi di sinistra o popolari, e anche tesi di destra/mercato che reggono (nella terza tornata nessuna va oltre «in parte», mentre due di sinistra risultano vere o quasi)
 - [ ] Aggiungere a `proprieta-furto` i fatti empirici sottostanti (unica normativa senza)
 - [ ] Per ogni affermazione normativa: elenco dei fatti empirici sottostanti
@@ -34,7 +34,7 @@
 - Limite: SPIVA e CBO bloccano il fetch automatico (403); per SPIVA le cifre precise non sono state ricontrollate sul PDF, quindi la scheda cita solo la conclusione qualitativa.
 
 ## Log
-- 2026-12-24: terza tornata, 15 affermazioni (30 totali) sul branch `claude/claims-batch-3`, in PR in attesa di lettura; `claims.json` ora caricato con `?v=`
+- 2026-12-24: terza tornata, 15 affermazioni (30 totali) lette da Alessio e unite a `main` (PR #5); `claims.json` ora caricato con `?v=`
 - 2026-12-24: pulsante chiaro/scuro (`theme.js` di site-notes, all'inizio segue il sistema); widget note 2.1: sulla pagina resta solo il pulsante Feedback, i link al sito personale stanno nel pannello
 - 2026-11-06: etichette di schieramento multiple (campo `sides`, aggiunte sinistra/destra/liberista); aggiunte 10 affermazioni (affitto, dividendi, rent control, dazi, disuguaglianza, immigrazione, divario di genere, debito 90%, carbon pricing, proprieta' come furto): 15 totali. Fonti non lette per intero: Nature (redirect), JSTOR/Nobel (403), Beracha-Johnson e Miller-Modigliani solo pagina bibliografica; nessun grafico OWID adatto trovato.
 - 2026-11-06: repo pubblico, sito online su GitHub Pages: https://alessiomartini.github.io/myths-vs-data/
