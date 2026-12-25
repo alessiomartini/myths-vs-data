@@ -356,8 +356,25 @@
     "type": "normativo",
     "verdict": "Nessun verdetto: è un giudizio di valore (formula di Proudhon, 1840), non verificabile con i dati.",
     "evidence": "non empirico",
-    "summary": "L'affermazione dipende da una teoria di che cosa renda legittimo possedere qualcosa: con i dati non si può dire che sia vera o falsa. Si possono discutere fatti empirici collegati, per esempio come i diritti di proprietà si leghino a investimenti e crescita, tema su cui la letteratura è dibattuta; questa scheda non lo riassume per non citare fonti non verificate.",
-    "sources": [],
+    "summary": "L'affermazione dipende da una teoria di che cosa renda legittimo possedere qualcosa: con i dati non si può dire che sia vera o falsa. Alcuni fatti che entrano nella discussione: (1) in un quartiere povero di Buenos Aires, dove per le vicende di una causa solo alcuni occupanti hanno ricevuto il titolo di proprietà, chi l'ha avuto ha investito di più nella casa e nell'istruzione dei figli, senza però ottenere più credito (Galiani e Schargrodsky, 2010). Una rassegna sistematica di 20 studi quantitativi e nove qualitativi trova che il riconoscimento dei diritti sulla terra aumenta produttività e reddito, con differenze marcate fra regioni, e che gli studi qualitativi segnalano anche effetti negativi (Lawry e coautori, 2017). (2) Usando differenze storiche fra ex colonie, Acemoglu e Johnson trovano che le istituzioni che proteggono la proprietà dall'esproprio da parte di governo ed élite hanno un effetto forte su crescita e investimenti di lungo periodo. (3) La proprietà privata e quella dello Stato non sono le uniche possibilità: Elinor Ostrom, premiata dal Nobel per l'economia nel 2009, ha mostrato che comunità locali possono darsi regole per gestire in modo sostenibile pascoli, acque di pesca e foreste in comune. Di Galiani e Schargrodsky, di Lawry e coautori e di Acemoglu e Johnson è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Galiani e Schargrodsky (2010), Property rights for the poor: Effects of land titling, Journal of Public Economics 94",
+        "url": "https://econpapers.repec.org/article/eeepubeco/v_3a94_3ay_3a2010_3ai_3a9-10_3ap_3a700-729.htm"
+      },
+      {
+        "title": "Lawry et al. (2017), The impact of land property rights interventions on investment and agricultural productivity in developing countries: a systematic review, Journal of Development Effectiveness 9(1)",
+        "url": "https://econpapers.repec.org/article/tafjdevef/v_3a9_3ay_3a2017_3ai_3a1_3ap_3a61-81.htm"
+      },
+      {
+        "title": "Acemoglu e Johnson (2003), Unbundling Institutions, NBER Working Paper 9934",
+        "url": "https://www.nber.org/papers/w9934"
+      },
+      {
+        "title": "NobelPrize.org, Elinor Ostrom: Facts (premio 2009)",
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/"
+      }
+    ],
     "chart": ""
   },
   {
