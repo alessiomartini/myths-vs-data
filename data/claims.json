@@ -28,17 +28,17 @@
     ],
     "topic": "Debito pubblico",
     "type": "empirico",
-    "verdict": "Falso: gli aiuti esteri sono circa l'1% del bilancio federale USA, troppo poco per incidere sul debito.",
+    "verdict": "Falso: gli aiuti esteri sono circa l'1% del bilancio federale USA o meno, troppo poco per incidere sul debito.",
     "evidence": "consenso",
-    "summary": "Il Congressional Research Service stima gli aiuti esteri USA in circa l'1% del bilancio federale (48,18 miliardi di dollari nell'anno fiscale 2019) e in circa il 3,9% della spesa discrezionale (anno fiscale 2022). Un sondaggio KFF del 2025 mostra che gli americani stimano in media il 26% e solo l'11% indica l'1% o meno. Tagliare tutti gli aiuti non chiuderebbe il deficit; se sia giusto darli o no è invece una questione di valori (affermazione normativa a parte).",
+    "summary": "Il Congressional Research Service (aggiornamento del 18 dicembre 2026) stima che nell'anno fiscale 2025 gli USA abbiano impegnato 48,3 miliardi di dollari in aiuti esteri: circa lo 0,6% del bilancio federale e il 2,6% della spesa discrezionale. Nel 2023, prima dei tagli del 2025 e con gli aiuti straordinari all'Ucraina, erano 99,9 miliardi, circa l'1,5%. I dati 2025 non sono completi per alcuni dipartimenti. Un sondaggio KFF del 2025 mostra che gli americani stimano in media il 26% e solo l'11% indica l'1% o meno. Tagliare tutti gli aiuti non chiuderebbe il deficit; se sia giusto darli o no è invece una questione di valori.",
     "sources": [
       {
-        "title": "CRS, Foreign Assistance: An Introduction to U.S. Programs and Policy (R40213)",
-        "url": "https://www.everycrsreport.com/reports/R40213.html"
+        "title": "CRS IF10183, U.S. Foreign Assistance (aggiornato il 18 dicembre 2026)",
+        "url": "https://www.everycrsreport.com/reports/IF10183.html"
       },
       {
-        "title": "CRS Insight IF10183 (novembre 2024)",
-        "url": "https://www.everycrsreport.com/files/2024-11-01_IF10183_a94ece50e7d0f5015b2087aabd23ec7335dfec37.html"
+        "title": "CRS IF10183 (versione di agosto 2025, dati 2023)",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10183/IF10183.17.pdf"
       },
       {
         "title": "KFF, sondaggio su USAID e aiuti esteri (marzo 2025)",
@@ -57,11 +57,15 @@
     "type": "empirico",
     "verdict": "Fuorviante: replicano il mercato, ma nel lungo periodo la maggior parte dei fondi attivi fa peggio.",
     "evidence": "consenso",
-    "summary": "Il rapporto SPIVA di S&P Dow Jones Indices confronta ogni anno i fondi attivi con i loro indici. Nell'edizione a fine 2024, su 15 anni nessuna categoria ha visto la maggioranza dei gestori attivi battere il proprio benchmark. Un indice è dunque 'medio' prima dei costi, ma dopo i costi batte la maggioranza dei gestori attivi. Limiti: SPIVA copre fondi USA, alcuni anni e categorie vedono i gestori attivi andare meglio, e i gestori vincenti non sono identificabili in anticipo (la persistenza è debole). Le cifre esatte per categoria non sono state ricontrollate sul PDF: consultare il rapporto.",
+    "summary": "Il rapporto SPIVA di S&P Dow Jones Indices confronta ogni anno i fondi attivi con i loro indici. Nell'edizione a fine 2025, su 15 anni ha fatto peggio del proprio indice l'89,9% dei fondi USA ad alta capitalizzazione (contro l'S&P 500), e la maggioranza dei fondi ha fatto peggio in tutte le 18 categorie azionarie della tabella, da circa il 76% al 98%. Pesa anche la sopravvivenza: dei 1.082 fondi ad alta capitalizzazione esistenti 15 anni prima ne restava circa la metà. Un indice è dunque 'medio' prima dei costi, ma dopo i costi batte la maggior parte dei gestori attivi. Limiti: SPIVA riguarda qui fondi USA; in singoli anni alcune categorie vanno meglio (nel 2025 solo il 40,7% dei fondi a bassa capitalizzazione ha fatto peggio dell'indice); il rapporto è di chi vende gli indici. Letto in una copia del PDF ufficiale ospitata da terzi.",
     "sources": [
       {
-        "title": "S&P Dow Jones Indices, SPIVA U.S. Year-End 2024",
-        "url": "https://www.spglobal.com/spdji/en/spiva/article/spiva-us-year-end-2024"
+        "title": "S&P Dow Jones Indices, SPIVA U.S. Scorecard Year-End 2025 (copia del PDF)",
+        "url": "https://www.ariesadvisors.com/files/spiva-us-year-end-2025.pdf"
+      },
+      {
+        "title": "S&P Dow Jones Indices, pagina SPIVA",
+        "url": "https://www.spglobal.com/spdji/en/research-insights/spiva/"
       }
     ],
     "chart": ""
@@ -137,11 +141,19 @@
     "type": "empirico",
     "verdict": "Dipende: anche la proprietà ha costi che non si recuperano (interessi, tasse, manutenzione), e il confronto cambia con prezzi, tassi e anni di permanenza.",
     "evidence": "misto",
-    "summary": "Chi paga l'affitto non accumula patrimonio immobiliare, ma chi compra paga interessi del mutuo, imposte sull'immobile, manutenzione e costi di transazione, che non tornano indietro, e rinuncia al rendimento che avrebbe avuto investendo altrove l'anticipo. Beracha e Johnson (Real Estate Economics 2012) confrontano comprare e affittare su oltre 30 anni di dati USA: per la maggior parte del periodo studiato, affittare e investire la differenza avrebbe lasciato più ricchezza che comprare; l'acquisto resta però conveniente se la differenza non viene davvero investita (la casa funziona anche da risparmio forzato). Il risultato dipende dall'andamento dei prezzi delle case, dai tassi del mutuo, dalla durata di permanenza e dalle regole fiscali: lo studio è americano e non si trasferisce automaticamente all'Italia. L'abstract sul sito dell'editore non è accessibile: la sintesi si basa sulla pagina bibliografica e su un comunicato dell'università (FIU), non sul testo dell'articolo.",
+    "summary": "Chi paga l'affitto non accumula patrimonio immobiliare, ma chi compra paga interessi del mutuo, imposte sull'immobile, manutenzione e costi di transazione, che non tornano indietro, e rinuncia al rendimento che avrebbe avuto investendo altrove l'anticipo. Beracha e Johnson (Real Estate Economics 2012) simulano comprare o affittare negli USA fra 1978 e 2009, con una permanenza di otto anni: per la maggior parte del periodo affittare avrebbe lasciato più ricchezza, a condizione che chi affitta reinvesta sempre la differenza, almeno al tasso senza rischio. Gli autori notano che la proprietà funziona anche da risparmio forzato, e che alla fine del periodo studiato le condizioni erano tornate a favore dell'acquisto. Dall'altra parte, Sinai e Souleles (2005) mostrano che possedere casa protegge dal rischio che l'affitto salga, e che questo conta di più per chi prevede di restare a lungo. Il risultato dipende da prezzi, tassi, permanenza e regole fiscali: sono studi americani, che non si trasferiscono automaticamente all'Italia. L'articolo di Beracha e Johnson è stato letto in una copia in rete; di Sinai e Souleles solo l'abstract.",
     "sources": [
       {
         "title": "Beracha e Johnson (2012), Lessons from Over 30 Years of Buy versus Rent Decisions, Real Estate Economics 40(2)",
         "url": "https://econpapers.repec.org/RePEc:bla:reesec:v:40:y:2012:i:2:p:217-247"
+      },
+      {
+        "title": "Beracha e Johnson, testo dell'articolo (copia in rete)",
+        "url": "https://r.jordan.im/download/investing/beracha2012.pdf"
+      },
+      {
+        "title": "Sinai e Souleles (2003), Owner-Occupied Housing as a Hedge Against Rent Risk, NBER Working Paper 9462 (poi QJE 2005)",
+        "url": "https://www.nber.org/papers/w9462"
       }
     ],
     "chart": ""
@@ -156,8 +168,12 @@
     "type": "empirico",
     "verdict": "Fuorviante: quando l'azienda stacca il dividendo il prezzo dell'azione cala, in teoria dello stesso importo; il dividendo sposta valore, non lo crea.",
     "evidence": "consenso",
-    "summary": "Nel modello di Miller e Modigliani (Journal of Business 1961), in mercati perfetti (senza tasse né costi di transazione) la politica dei dividendi non cambia il valore dell'impresa: pagare un dividendo equivale a vendere una parte dell'azione, e l'investitore può ottenere lo stesso flusso vendendo azioni ('dividendo fai da te'). Elton e Gruber (Review of Economics and Statistics 1970) studiano il prezzo al giorno dello stacco: il calo è tipicamente inferiore al dividendo, e lo spiegano con il diverso trattamento fiscale di dividendi e plusvalenze. Quindi il dividendo non è un guadagno 'in più' rispetto al rendimento totale (dividendi più variazione di prezzo); può però convenire o no a seconda delle tasse e delle preferenze di chi investe (ad esempio chi vuole un reddito regolare senza vendere). Le pagine delle fonti riportano solo titolo e autori: le conclusioni sono quelle note della letteratura, non lette qui sul testo.",
+    "summary": "Nel modello di Miller e Modigliani (Journal of Business 1961), in mercati perfetti (senza tasse né costi di transazione) la politica dei dividendi non cambia il valore dell'impresa: l'investitore può ottenere lo stesso flusso vendendo azioni ('dividendo fai da te'). Elton e Gruber (Review of Economics and Statistics 1970) studiano il prezzo al giorno dello stacco e legano l'entità del calo al trattamento fiscale di dividendi e plusvalenze. Hartzmark e Solomon (Journal of Finance 2019) trovano che molti investitori, fondi compresi, si comportano come se dividendi e variazioni di prezzo fossero cose separate, senza considerare che il dividendo fa scendere il prezzo: per esempio reinvestono raramente i dividendi e ne cercano di più quando i tassi sono bassi. Il dividendo quindi non è un guadagno 'in più' rispetto al rendimento totale (dividendi più variazione di prezzo); può però convenire o no secondo le tasse e le preferenze di chi investe. Di Miller e Modigliani e di Elton e Gruber sono state viste solo le pagine bibliografiche; di Hartzmark e Solomon l'abstract.",
     "sources": [
+      {
+        "title": "Hartzmark e Solomon (2019), The Dividend Disconnect, Journal of Finance 74(5)",
+        "url": "https://econpapers.repec.org/article/blajfinan/v_3a74_3ay_3a2019_3ai_3a5_3ap_3a2153-2199.htm"
+      },
       {
         "title": "Miller e Modigliani (1961), Dividend Policy, Growth, and the Valuation of Shares, Journal of Business 34(4)",
         "url": "https://econpapers.repec.org/RePEc:ucp:jnlbus:v:34:y:1961:p:411"
@@ -232,8 +248,12 @@
     "type": "empirico",
     "verdict": "Dipende da cosa si misura: fra paesi è calata, dentro molti paesi è salita.",
     "evidence": "misto",
-    "summary": "Il World Inequality Report 2022 (World Inequality Lab) riporta che il 10% più ricco della popolazione mondiale riceve circa il 52% del reddito globale e la metà più povera circa l'8,5%. Il rapporto fra il reddito medio del 10% dei paesi più ricchi e quello del 50% dei paesi più poveri è sceso in vent'anni da circa 50 a poco meno di 40; all'interno dei paesi, il rapporto fra il top 10% e il 50% più povero degli individui è quasi raddoppiato (da 8,5 a 15). La disuguaglianza globale fra individui dipende quindi da due forze opposte: il recupero di paesi grandi come la Cina (che riduce il divario fra paesi) e l'aumento delle disuguaglianze interne in molti paesi. Le stime dell'indice di Gini globale (ad esempio di Milanovic) dipendono da dati e metodi diversi e non ho potuto verificarle direttamente: la scheda non cita cifre su quel punto. I dati sono nel World Inequality Database.",
+    "summary": "Il World Inequality Report 2026 (World Inequality Lab) riporta che il 10% più ricco della popolazione mondiale guadagna più di tutto il restante 90%, mentre la metà più povera riceve meno del 10% del reddito; per la ricchezza il 10% più ricco ne possiede tre quarti e la metà più povera il 2%. La quota di ricchezza dello 0,001% più ricco (meno di 60.000 persone) è salita da quasi il 4% nel 1995 a oltre il 6%. Per l'andamento, l'edizione 2022 dello stesso rapporto mostra due forze opposte: il rapporto fra il reddito medio del 10% dei paesi più ricchi e quello del 50% dei paesi più poveri è sceso in vent'anni da circa 50 a poco meno di 40, mentre all'interno dei paesi il rapporto fra il top 10% e il 50% più povero è quasi raddoppiato (da 8,5 a 15). Le stime dell'indice di Gini globale dipendono da dati e metodi diversi e la scheda non le cita. I dati sono nel World Inequality Database.",
     "sources": [
+      {
+        "title": "World Inequality Lab, World Inequality Report 2026, Executive Summary",
+        "url": "https://wir2026.wid.world/insight/executive-summary/"
+      },
       {
         "title": "World Inequality Lab, World Inequality Report 2022, Executive Summary",
         "url": "https://wir2022.wid.world/executive-summary/"
@@ -317,6 +337,10 @@
       {
         "title": "Égert (2013), The 90% Public Debt Threshold: The Rise and Fall of a Stylised Fact, CESifo WP 4242",
         "url": "https://www.ifo.de/en/cesifo/publications/2013/working-paper/90-public-debt-threshold-rise-and-fall-stylised-fact"
+      },
+      {
+        "title": "Herndon, Ash, Pollin (2013), working paper PERI 322, abstract",
+        "url": "https://econpapers.repec.org/paper/umaperiwp/wp322.htm"
       }
     ],
     "chart": ""
@@ -332,7 +356,7 @@
     "type": "empirico",
     "verdict": "Falso in media: le valutazioni ex post trovano riduzioni, spesso modeste e con prezzi bassi.",
     "evidence": "consenso",
-    "summary": "Döbbeling-Hildebrandt e coautori (Nature Communications 2024) hanno fatto una revisione sistematica con meta-analisi: 16.748 studi esaminati, 80 valutazioni ex post pertinenti, 483 stime di effetto su 21 schemi di prezzo del carbonio. Trovano riduzioni delle emissioni immediate e sostanziali in almeno 17 schemi, anche con prezzi bassi nella maggior parte dei casi; le riduzioni statisticamente significative vanno da circa il 5% al 21%, ovvero circa il 4%-15% dopo la correzione per bias di pubblicazione. Per l'EU ETS la Commissione europea indica emissioni dei settori coperti circa il 50% sotto i livelli del 2005 (dati 2024), con il settore elettrico come principale motore; attribuire il calo al solo prezzo del carbonio è però difficile (contano rinnovabili, prezzo del gas, crisi economiche, altre politiche). Limiti: molti schemi non sono valutati. Il sito di Nature blocca il caricamento automatico: le cifre della meta-analisi sono confermate dall'abstract e dal DOI come riportati dai risultati di ricerca, non lette sulla pagina.",
+    "summary": "Döbbeling-Hildebrandt e coautori (Nature Communications 2024) hanno fatto una revisione sistematica con meta-analisi: 16.748 studi esaminati, 80 valutazioni ex post pertinenti, 483 stime di effetto su 21 schemi di prezzo del carbonio. Trovano riduzioni delle emissioni immediate e sostanziali in almeno 17 schemi, anche con prezzi bassi nella maggior parte dei casi; le riduzioni statisticamente significative vanno da circa il 5% al 21%, ovvero circa il 4%-15% dopo la correzione per bias di pubblicazione. Per l'EU ETS la Commissione europea indica emissioni dei settori coperti circa il 50% sotto i livelli del 2005 (dati 2024), con il settore elettrico come principale motore; attribuire il calo al solo prezzo del carbonio è però difficile (contano rinnovabili, prezzo del gas, crisi economiche, altre politiche). Limiti: molti schemi non sono valutati. Della meta-analisi è stato letto l'abstract.",
     "sources": [
       {
         "title": "Döbbeling-Hildebrandt et al. (2024), Systematic review and meta-analysis of ex-post evaluations on the effectiveness of carbon pricing, Nature Communications 15, 4147",
@@ -341,6 +365,10 @@
       {
         "title": "Commissione europea, EU ETS: emissioni dei settori coperti circa -50% dal 2005 (4 aprile 2025)",
         "url": "https://climate.ec.europa.eu/news-your-voice/news/eu-emissions-trading-system-has-reduced-emissions-sectors-covered-50-2005-2025-04-04_sl"
+      },
+      {
+        "title": "Döbbeling-Hildebrandt et al. (2024), testo ad accesso libero su PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11099057/"
       }
     ],
     "chart": ""
