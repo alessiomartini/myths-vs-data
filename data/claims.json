@@ -892,15 +892,13 @@
     "id": "debito-pubblico-famiglia",
     "claim": "Il debito pubblico è come il debito di una famiglia: va ripagato tutto",
     "sides": [
-      "popolare",
-      "liberista",
-      "destra"
+      "popolare"
     ],
     "topic": "Debito pubblico",
     "type": "empirico",
     "verdict": "Fuorviante: uno Stato può rinnovare il debito senza azzerarlo, ma il debito può avere comunque costi.",
     "evidence": "misto",
-    "summary": "A differenza di una famiglia, uno Stato non ha una data entro cui deve aver restituito tutto: emette nuovi titoli per rimborsare quelli in scadenza, e conta il rapporto fra debito e PIL. Blanchard (discorso da presidente dell'American Economic Association, 2019) mostra che quando il tasso sui titoli sicuri resta sotto il tasso di crescita si può rinnovare il debito senza aumentare le tasse in seguito, e osserva che per gli USA questa situazione è stata storicamente la norma più che l'eccezione. Aggiunge che anche senza costi di bilancio il debito riduce l'accumulazione di capitale e può quindi avere costi per il benessere. Limiti: il ragionamento dipende dal rapporto fra tassi e crescita, che può cambiare, e riguarda soprattutto gli USA; un paese che non controlla la propria moneta o perde la fiducia dei creditori è in una situazione diversa. È stato letto solo l'abstract.",
+    "summary": "A differenza di una famiglia, uno Stato non ha una data entro cui deve aver restituito tutto: emette nuovi titoli per rimborsare quelli in scadenza, e conta il rapporto fra debito e PIL. Blanchard (discorso da presidente dell'American Economic Association, 2019) mostra che quando il tasso sui titoli sicuri resta sotto il tasso di crescita rinnovare il debito senza aumentare le tasse in seguito può essere possibile, e osserva che per gli USA questa situazione è stata storicamente la norma più che l'eccezione. Aggiunge che anche senza costi di bilancio il debito riduce l'accumulazione di capitale e può quindi avere costi per il benessere. Limiti: il ragionamento dipende dal rapporto fra tassi e crescita, che può cambiare, e riguarda soprattutto gli USA; un paese che non controlla la propria moneta o perde la fiducia dei creditori è in una situazione diversa. È stato letto solo l'abstract.",
     "sources": [
       {
         "title": "Blanchard (2019), Public Debt and Low Interest Rates, NBER Working Paper 25621 (poi American Economic Review)",
@@ -950,5 +948,75 @@
       }
     ],
     "chart": ""
+  },
+  {
+    "id": "austerita-danneggia-economia",
+    "claim": "L'austerità nelle crisi fa crollare l'economia",
+    "sides": [
+      "sinistra"
+    ],
+    "topic": "Debito pubblico",
+    "type": "empirico",
+    "verdict": "In parte: dopo il 2008 i tagli hanno frenato la crescita più del previsto, ma l'effetto dipende dal momento e da che cosa si taglia o si tassa.",
+    "evidence": "misto",
+    "summary": "Blanchard e Leigh (FMI, NBER 2013) trovano che nelle economie avanzate, durante la crisi, i paesi con consolidamenti di bilancio programmati più forti hanno avuto una crescita inferiore alle previsioni, soprattutto all'inizio: chi faceva le previsioni aveva sottostimato i moltiplicatori fiscali. La relazione è più debole negli anni successivi. Alesina, Barbiero, Favero, Giavazzi e Paradisi (NBER 2017), su oltre 3.500 misure in 16 paesi OCSE, trovano che conta la composizione: i tagli di spesa e di trasferimenti fanno molto meno danni degli aumenti di tasse. Nessuno dei due studi dice che il consolidamento non abbia costi in ogni caso, né che li abbia sempre uguali. Di entrambi è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Blanchard e Leigh (2013), Growth Forecast Errors and Fiscal Multipliers, NBER Working Paper 18779",
+        "url": "https://www.nber.org/papers/w18779"
+      },
+      {
+        "title": "Alesina, Barbiero, Favero, Giavazzi, Paradisi (2017), The Effects of Fiscal Consolidations: Theory and Evidence, NBER Working Paper 23385",
+        "url": "https://www.nber.org/papers/w23385"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "miliardari-meno-tasse",
+    "claim": "I miliardari pagano meno tasse delle persone comuni",
+    "sides": [
+      "sinistra",
+      "critico del mercato"
+    ],
+    "topic": "Tasse",
+    "type": "empirico",
+    "verdict": "Vero negli USA per i circa 400 più ricchi, secondo la stima più recente che li segue uno per uno; il risultato dipende da come si misura il reddito.",
+    "evidence": "misto",
+    "summary": "Balkir, Saez, Yagan e Zucman (NBER 2025) collegano l'elenco Forbes 400 alle dichiarazioni fiscali: nel 2018-2020 i circa 400 più ricchi (lo 0,0002% delle famiglie) hanno pagato in media il 24% del loro reddito economico, contro il 30% della popolazione nel complesso e il 45% di chi ha i redditi da lavoro più alti. Secondo gli autori dipende soprattutto dal poco reddito imponibile: le società che possiedono distribuiscono pochi dividendi. Il reddito 'economico' include guadagni che il fisco non tassa finché non sono realizzati. Sull'insieme dei redditi alti il dibattito è aperto: Auten e Splinter (Journal of Political Economy 2024) trovano quote dei più ricchi più basse e cresciute meno di quanto stimano altri studi, e un sistema che redistribuisce di più; non studiano però gli stessi 400. Limiti: dati USA; della prima ricerca è stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Balkir, Saez, Yagan, Zucman (2025), How Much Tax Do US Billionaires Pay?, NBER Working Paper 34170",
+        "url": "https://www.nber.org/papers/w34170"
+      },
+      {
+        "title": "Auten e Splinter (2024), Income Inequality in the United States: Using Tax Data to Measure Long-Term Trends, Journal of Political Economy 132(7)",
+        "url": "https://www.davidsplinter.com/AutenSplinter-Tax_Data_and_Inequality.pdf"
+      }
+    ],
+    "chart": ""
+  },
+  {
+    "id": "sanita-usa-spesa-risultati",
+    "claim": "Gli Stati Uniti spendono più di tutti in sanità ma vivono meno",
+    "sides": [
+      "sinistra"
+    ],
+    "topic": "Sanità",
+    "type": "empirico",
+    "verdict": "Vero nel confronto con altri paesi ricchi; l'aspettativa di vita però non dipende solo dalla sanità.",
+    "evidence": "consenso",
+    "summary": "Papanicolas, Woskie e Jha (JAMA 2018) confrontano gli USA con altri 10 paesi ad alto reddito, soprattutto su dati 2013-2016: nel 2016 gli USA spendevano il 17,8% del PIL in sanità (gli altri fra 9,6% e 12,4%), avevano il 90% di popolazione assicurata (gli altri 99-100%), l'aspettativa di vita più bassa (78,8 anni contro 80,7-83,9) e la mortalità infantile più alta. Sull'aspettativa di vita pesano però anche fattori fuori dalla sanità: per esempio il 70,1% degli adulti USA era sovrappeso o obeso, mentre i fumatori erano meno che quasi ovunque. Il confronto non basta quindi a dire quanto del divario si debba al sistema sanitario. I numeri sono del 2016; il grafico mostra l'andamento. È stato letto solo l'abstract.",
+    "sources": [
+      {
+        "title": "Papanicolas, Woskie, Jha (2018), Health Care Spending in the United States and Other High-Income Countries, JAMA 319(10)",
+        "url": "https://doi.org/10.1001/jama.2018.1150"
+      },
+      {
+        "title": "Our World in Data, Life expectancy vs. health spending",
+        "url": "https://ourworldindata.org/grapher/life-expectancy-vs-health-expenditure"
+      }
+    ],
+    "chart": "https://ourworldindata.org/grapher/life-expectancy-vs-health-expenditure"
   }
 ]
